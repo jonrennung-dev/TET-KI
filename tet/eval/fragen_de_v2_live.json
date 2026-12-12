@@ -1,0 +1,152 @@
+[
+  {
+    "id": "L001",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Welche Problemlösungsverfahren führt künstliche Intelligenz anhand von Eingaben aus?",
+    "erwartete_stichwoerter": ["Problemlösungsverfahren", "Eingaben"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Künstliche Intelligenz (kurz KI, englisch artificial intelligence, kurz AI) ist ein Forschungs- und Anwendungsgebiet der Informatik. Es handelt sich dabei um verschiedene Klassen von Problemlösungsverfahren, die anhand von Eingaben aus ihrer Umgebung Handlungen ausführen.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz"
+  },
+  {
+    "id": "L002",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Welche Teilgebiete stehen dem maschinellen Lernen in der KI gegenüber?",
+    "erwartete_stichwoerter": ["maschinelles Lernen", "symbolischen"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Historisch ist der Begriff nicht einheitlich definiert, sondern kann sich einerseits auf „Intelligenz“ im Sinne der Nachbildung menschlichen Verhaltens beispielsweise bei der Bilderkennung oder der Interaktion in menschlicher Sprache beziehen, andererseits auf die Fähigkeit zu rationalem, logikbasiertem Schlussfolgern. In der öffentlichen Wahrnehmung werden häufig maschinelles Lernen und die auf diesem Prinzip aufbauenden Chatbots mit dem Begriff der künstlichen Intelligenz gleichgesetzt. Maschinelles Lernen ist jedoch nur eines von mehreren Teilgebieten des Feldes; ihm stehen beispielsweise traditionelle logik- und regelbasierte Ansätze wie die der symbolischen künstlichen Intelligenz gegenüber, welche ergänzend auch in Chatbots zum Einsatz kommen.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz"
+  },
+  {
+    "id": "L003",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Welche zwei Bereiche werden bei künstlicher Intelligenz unterschieden?",
+    "erwartete_stichwoerter": ["schwache KI", "starke KI"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Im Laufe der Zeit haben sich innerhalb der KI-Forschung zahlreiche Teilgebiete und Methoden herausgebildet. Zudem wird unterschieden, welche Probleme mit den Methoden der KI gelöst werden sollen. Dabei werden zwei Bereiche unterschieden: schwache KI und starke KI.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz"
+  },
+  {
+    "id": "L004",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Was untersuchen statistische Algorithmen beim maschinellen Lernen und wofür benötigen sie Beispieldaten?",
+    "erwartete_stichwoerter": ["statistische Algorithmen", "Beispieldaten"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Maschinelles Lernen (ML) entwickelt, untersucht und verwendet statistische Algorithmen, auch Lernalgorithmen genannt. Solche Algorithmen können lernen, komplizierte Probleme zu lösen, obwohl der Lösungsweg nicht einfach durch Regeln beschrieben werden kann. Dazu benötigen die Algorithmen viele Beispieldaten. Ein bekanntes Anwendungsbeispiel ist die Bilderkennung. In der mathematischen Statistik bezeichnet man dieses Fachgebiet auch als statistisches Lernen.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/Maschinelles_Lernen"
+  },
+  {
+    "id": "L005",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Wie verallgemeinert ein Lernalgorithmus von Beispieldaten auf neue Fälle?",
+    "erwartete_stichwoerter": ["Lernalgorithmus", "Beispieldaten"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Ein Lernalgorithmus bildet vorgegebene Beispieldaten auf ein mathematisches Modell ab. Dabei passt der Lernalgorithmus das Modell so an, dass es von den Beispieldaten auf neue Fälle verallgemeinern kann. Dieser Vorgang wird Training genannt. Nach dem Training ist der gefundene Lösungsweg im Modell gespeichert. Er wird nicht explizit programmiert. Das trainierte Modell kann für neue Daten Vorhersagen treffen oder Empfehlungen und Entscheidungen erzeugen.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/Maschinelles_Lernen"
+  },
+  {
+    "id": "L006",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Wie lösen textbasierte Dialogsysteme Aufgaben mithilfe von maschinellem Lernen trainierten Modellen?",
+    "erwartete_stichwoerter": ["textbasierte Dialogsysteme", "maschinellem Lernen"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Aus dem weiten Spektrum möglicher Anwendungen seien hier genannt: Spamfilter, automatisierte Diagnoseverfahren, Erkennung von Kreditkartenbetrug, Aktienmarktanalysen, Klassifikation von Nukleotidsequenzen, Sprach- und Texterkennung. Seit 2023 wurden textbasierte Dialogsysteme allgemein bekannt, die Aufgaben mithilfe von Modellen lösen, die mit maschinellem Lernen trainiert wurden.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/Maschinelles_Lernen"
+  },
+  {
+    "id": "L007",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Wie sind die künstlichen Neuronen in einem KNN üblicherweise organisiert?",
+    "erwartete_stichwoerter": ["Neuronen", "Schichten"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Künstliche neuronale Netze, auch künstliche neuronale Netzwerke, kurz: KNN (englisch artificial neural network, ANN), sind Netze aus künstlichen Neuronen, deren Aufbau von den Netzwerken biologischer Neuronen in Gehirnen inspiriert wurde. Die künstlichen Neuronen in einem KNN sind miteinander verbunden und in der Regel in Schichten organisiert.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/K%C3%BCnstliches_neuronales_Netz"
+  },
+  {
+    "id": "L008",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Welche Probleme lassen sich mit Computern lösen, wenn es viele Beispieldaten statt einfacher Regeln gibt?",
+    "erwartete_stichwoerter": ["Probleme", "Regeln", "Daten"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "KNN werden beim maschinellen Lernen eingesetzt. Damit können spezielle Probleme mittels Computern gelöst werden, die zu kompliziert sind, um sie mit Regeln zu beschreiben, zu denen es aber viele Daten gibt, die als Beispiele für die gewünschte Lösung dienen können.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/K%C3%BCnstliches_neuronales_Netz"
+  },
+  {
+    "id": "L009",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Welche Fortschritte und Anwendungen werden für Deep Learning genannt?",
+    "erwartete_stichwoerter": ["Deep Learning", "Bilderkennung", "Spracherkennung"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "KNN bilden die Basis für Deep Learning, das ab etwa 2006 erhebliche Fortschritte bei der Analyse von großen Datenmengen erlaubte. Erfolgreiche Anwendungen des Deep Learning sind beispielsweise Bilderkennung und Spracherkennung.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/K%C3%BCnstliches_neuronales_Netz"
+  },
+  {
+    "id": "L010",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Wie strukturiert Python Programmblöcke und welche Art von Programmiersprache ist es?",
+    "erwartete_stichwoerter": ["Programmiersprache", "Einrückungen", "Klammern"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Python ([ˈpʰaɪθn̩], [ˈpʰaɪθɑn], auf Deutsch auch [ˈpʰyːtɔn]) ist eine universell nutzbare, üblicherweise interpretierte, höhere Programmiersprache. Sie hat den Anspruch, einen gut lesbaren, knappen Programmierstil zu fördern. So werden beispielsweise Blöcke nicht durch geschweifte Klammern, sondern durch Einrückungen strukturiert.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/Python_(Programmiersprache)"
+  },
+  {
+    "id": "L011",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Welche Programmierparadigmen unterstützt Python und wie werden Datentypen verwaltet?",
+    "erwartete_stichwoerter": ["Programmierparadigmen", "funktionale", "dynamische Typisierung"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Python unterstützt mehrere Programmierparadigmen, z. B. die objektorientierte, die aspektorientierte und die funktionale Programmierung. Ferner bietet es eine dynamische Typisierung. Wie viele dynamische Sprachen wird Python oft als Skriptsprache genutzt. Die Sprache weist ein offenes, gemeinschaftsbasiertes Entwicklungsmodell auf, das durch die gemeinnützige Python Software Foundation gestützt wird, die die Definition der Sprache in der Referenzumsetzung CPython pflegt.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/Python_(Programmiersprache)"
+  },
+  {
+    "id": "L012",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Wer entwickelte Python in Amsterdam und welches System war ursprünglich vorgesehen?",
+    "erwartete_stichwoerter": ["Guido van Rossum", "Amoeba", "ABC"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Die Sprache wurde Anfang der 1990er Jahre von Guido van Rossum am Centrum Wiskunde & Informatica in Amsterdam als Nachfolger für die Programmier-Lehrsprache ABC entwickelt und war ursprünglich für das verteilte Betriebssystem Amoeba gedacht.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/Python_(Programmiersprache)"
+  },
+  {
+    "id": "L013",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Welcher Aufmerksamkeitsmechanismus prägt die 2017 vorgestellte Transformer-Architektur?",
+    "erwartete_stichwoerter": ["Aufmerksamkeitsmechanismus", "2017", "GPT"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Ein Transformer ist eine von Google weiterentwickelte Deep Learning (DL)-Architektur, die einen sogenannten „Aufmerksamkeitsmechanismus“ (englisch attention) als Teil anderer Algorithmusartefakte einsetzt. Das Konzept wurde 2017 vorgestellt und ist Teil der Grundstruktur des generativen vortrainierten Transformers (GPT), auch bekannt als Large Language Models (LLM), sowie anderer vortrainierter Modelle. Letztere sind Modelle, die mithilfe eines großen Datensatzes trainiert wurden, um später für eine bestimmte Aufgabe eingesetzt zu werden.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/Transformer_(Maschinelles_Lernen)"
+  },
+  {
+    "id": "L014",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Wie werden Texte für maschinelle Übersetzung in Vektoren umgewandelt?",
+    "erwartete_stichwoerter": ["Worteinbettung", "Vektoren", "Übersetzung"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Im Anwendungsfall der maschinellen Übersetzung, wird Text durch Worteinbettung (Embedding) in numerische Darstellungen in Form von Vektoren umgewandelt und statistisch weiterverarbeitet. Dies kann z. B. dazu benutzt werden, Text von einer Sprache in eine andere zu übersetzen. Dazu wird ein Transformer mittels maschinellem Lernen (ML) anhand einer (großen) Menge von Beispieltexten trainiert, bevor das trainierte Modell dann zur Übersetzung verwendet werden kann. Weitere Beispielanwendungen von Transformer-Architekturen sind die Textgenerierung oder die Zusammenfassung längerer Texte. Transformer haben sich als effizienter als Long Short-Term Memory-Architekturen (LSTM) erwiesen. Letztere Architektur (LSTM) wird beispielsweise von Google Translate seit c. 2016 eingesetzt, eine Adaption der Neural Machine Translation (NMT) durch Google (GNMT). Der Fokus des restlichen Artikels liegt jedoch auf dem Prinzip der Transformer.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/Transformer_(Maschinelles_Lernen)"
+  },
+  {
+    "id": "L015",
+    "kategorie": "gesammelt_fixture",
+    "frage": "Auf welcher Konferenz wurde der Transformer vorgestellt und in welcher Arbeit beschrieben?",
+    "erwartete_stichwoerter": ["Neural Information Processing Systems", "Attention Is All You Need"],
+    "min_treffer": 2,
+    "quelle_noetig": false,
+    "fixture_text": "Transformer wurden 2017 im Rahmen der Neural Information Processing Systems-Konferenz (NeuIPS) von Google-Mitarbeitern vorgestellt und wenig später in der Arbeit Attention Is All You Need veröffentlicht. Die ersten Forschungen zu der Transformer-Technik (sogenannte „fast weight programmers“) gehen jedoch bis in die 1990er Jahre unter Jürgen Schmidhuber zurück.",
+    "fixture_quelle": "https://de.wikipedia.org/wiki/Transformer_(Maschinelles_Lernen)"
+  }
+]

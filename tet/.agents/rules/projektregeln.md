@@ -1,0 +1,1 @@
+Maßgeblich ist AGENTS.md.

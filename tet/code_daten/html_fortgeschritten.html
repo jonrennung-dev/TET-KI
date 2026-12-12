@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fortgeschrittenes HTML-Beispiel mit Formularen und ARIA.">
+  <title>Fortgeschrittenes HTML</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <header role="banner">
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="#inhalt">Zum Inhalt</a></li>
+        <li><a href="#formular">Formular</a></li>
+        <li><a href="#tabelle">Tabelle</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+    <article>
+      <h1>Willkommen</h1>
+      <p>Dies ist ein semantisches HTML5-Dokument mit Barrierefreiheit.</p>
+
+      <section id="formular" aria-labelledby="formular-titel">
+        <h2 id="formular-titel">Registrierung</h2>
+        <form method="post" action="/registrieren" novalidate>
+          <fieldset>
+            <legend>Persönliche Daten</legend>
+            <label for="vorname">Vorname <span aria-hidden="true">*</span></label>
+            <input type="text" id="vorname" name="vorname" required autocomplete="given-name">
+
+            <label for="email">E-Mail <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+
+            <label for="passwort">Passwort</label>
+            <input type="password" id="passwort" name="passwort" minlength="8"
+                   aria-describedby="passwort-hinweis">
+            <small id="passwort-hinweis">Mindestens 8 Zeichen.</small>
+          </fieldset>
+
+          <fieldset>
+            <legend>Einstellungen</legend>
+            <label>
+              <input type="checkbox" name="newsletter" value="ja">
+              Newsletter abonnieren
+            </label>
+            <label>
+              Sprache
+              <select name="sprache">
+                <option value="de" selected>Deutsch</option>
+                <option value="en">Englisch</option>
+                <option value="fr">Französisch</option>
+              </select>
+            </label>
+          </fieldset>
+
+          <button type="submit">Registrieren</button>
+          <button type="reset">Zurücksetzen</button>
+        </form>
+      </section>
+
+      <section id="tabelle" aria-labelledby="tabelle-titel">
+        <h2 id="tabelle-titel">Produktübersicht</h2>
+        <table>
+          <caption>Verfügbare Produkte und Preise</caption>
+          <thead>
+            <tr>
+              <th scope="col">Produkt</th>
+              <th scope="col">Preis</th>
+              <th scope="col">Lagerbestand</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Laptop</td>
+              <td>999 €</td>
+              <td>12</td>
+            </tr>
+            <tr>
+              <td>Maus</td>
+              <td>29 €</td>
+              <td>85</td>
+            </tr>
+            <tr>
+              <td>Tastatur</td>
+              <td>59 €</td>
+              <td>34</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">Gesamt Artikel</td>
+              <td>131</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+    </article>
+
+    <aside aria-label="Hinweise">
+      <h2>Tipp des Tages</h2>
+      <p>Verwende semantische HTML-Elemente für bessere Zugänglichkeit.</p>
+    </aside>
+  </main>
+
+  <footer role="contentinfo">
+    <p><small>&copy; 2024 Lokale KI. Alle Rechte vorbehalten.</small></p>
+  </footer>
+
+  <dialog id="bestaetigung" aria-labelledby="dialog-titel">
+    <h2 id="dialog-titel">Registrierung erfolgreich</h2>
+    <p>Dein Konto wurde erstellt.</p>
+    <form method="dialog">
+      <button>Schließen</button>
+    </form>
+  </dialog>
+</body>
+</html>

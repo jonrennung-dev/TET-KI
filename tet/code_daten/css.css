@@ -1,0 +1,17 @@
+:root {
+  --farbe: #176b87;
+  --abstand: 1rem;
+}
+
+body {
+  font-family: sans-serif;
+  margin: var(--abstand);
+  color: #202124;
+}
+
+.button {
+  background: var(--farbe);
+  border: 0;
+  color: white;
+  padding: 0.6rem 1rem;
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "wiki_kuenstliche_intelligenz",
+    "name": "Wikipedia - Künstliche Intelligenz",
+    "url": "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz",
+    "kategorie": "ki",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_maschinelles_lernen",
+    "name": "Wikipedia - Maschinelles Lernen",
+    "url": "https://de.wikipedia.org/wiki/Maschinelles_Lernen",
+    "kategorie": "ki",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_neuronales_netz",
+    "name": "Wikipedia - Künstliches neuronales Netz",
+    "url": "https://de.wikipedia.org/wiki/K%C3%BCnstliches_neuronales_Netz",
+    "kategorie": "ki",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_python",
+    "name": "Wikipedia - Python (Programmiersprache)",
+    "url": "https://de.wikipedia.org/wiki/Python_(Programmiersprache)",
+    "kategorie": "programmierung",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_transformer",
+    "name": "Wikipedia - Transformer (Maschinelles Lernen)",
+    "url": "https://de.wikipedia.org/wiki/Transformer_(Maschinelles_Lernen)",
+    "kategorie": "ki",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_deep_learning",
+    "name": "Wikipedia - Deep Learning",
+    "url": "https://de.wikipedia.org/wiki/Deep_Learning",
+    "kategorie": "ki",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_reinforcement_learning",
+    "name": "Wikipedia - Reinforcement Learning",
+    "url": "https://de.wikipedia.org/wiki/Reinforcement_Learning",
+    "kategorie": "ki",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_convolutional_neural_network",
+    "name": "Wikipedia - Convolutional Neural Network",
+    "url": "https://de.wikipedia.org/wiki/Convolutional_Neural_Network",
+    "kategorie": "ki",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_computerlinguistik",
+    "name": "Wikipedia - Computerlinguistik",
+    "url": "https://de.wikipedia.org/wiki/Computerlinguistik",
+    "kategorie": "ki",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_generative_adversarial_network",
+    "name": "Wikipedia - Generative Adversarial Network",
+    "url": "https://de.wikipedia.org/wiki/Generative_Adversarial_Network",
+    "kategorie": "ki",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": false
+  },
+  {
+    "id": "wiki_informatik",
+    "name": "Wikipedia - Informatik",
+    "url": "https://de.wikipedia.org/wiki/Informatik",
+    "kategorie": "allgemein",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_betriebssystem",
+    "name": "Wikipedia - Betriebssystem",
+    "url": "https://de.wikipedia.org/wiki/Betriebssystem",
+    "kategorie": "allgemein",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_algorithmus",
+    "name": "Wikipedia - Algorithmus",
+    "url": "https://de.wikipedia.org/wiki/Algorithmus",
+    "kategorie": "allgemein",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_datenbank",
+    "name": "Wikipedia - Datenbank",
+    "url": "https://de.wikipedia.org/wiki/Datenbank",
+    "kategorie": "allgemein",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_kryptographie",
+    "name": "Wikipedia - Kryptographie",
+    "url": "https://de.wikipedia.org/wiki/Kryptographie",
+    "kategorie": "allgemein",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_internet",
+    "name": "Wikipedia - Internet",
+    "url": "https://de.wikipedia.org/wiki/Internet",
+    "kategorie": "allgemein",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_sonnensystem",
+    "name": "Wikipedia - Sonnensystem",
+    "url": "https://de.wikipedia.org/wiki/Sonnensystem",
+    "kategorie": "naturwissenschaft",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_dna",
+    "name": "Wikipedia - Desoxyribonukleinsäure",
+    "url": "https://de.wikipedia.org/wiki/Desoxyribonukleins%C3%A4ure",
+    "kategorie": "naturwissenschaft",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_relativitaetstheorie",
+    "name": "Wikipedia - Relativitätstheorie",
+    "url": "https://de.wikipedia.org/wiki/Relativit%C3%A4tstheorie",
+    "kategorie": "naturwissenschaft",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  },
+  {
+    "id": "wiki_photosynthese",
+    "name": "Wikipedia - Photosynthese",
+    "url": "https://de.wikipedia.org/wiki/Photosynthese",
+    "kategorie": "naturwissenschaft",
+    "lizenz": "CC BY-SA 4.0",
+    "rate_limit_sekunden": 2.0,
+    "timeout_sekunden": 10,
+    "aktiv": true
+  }
+]

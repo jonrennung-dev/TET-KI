@@ -1,0 +1,5 @@
+Ein unabhängiger Prüfstand protokolliert Sensordaten in festen Zeitabständen. Vor jeder Messung gleicht die Steuerung die interne Uhr mit einem lokalen Referenztakt ab. Abweichungen werden markiert, aber nicht automatisch aus den Rohdaten entfernt.
+
+Für den zweiten Durchlauf erhält jedes Messpaket eine Prüfsumme und eine fortlaufende Kennung. Das Archiv speichert die Kennung zusammen mit Einheit, Messzeit und Herkunft. Wenn ein Paket unvollständig ist, bleibt es als fehlerhaft sichtbar und wird nicht stillschweigend ergänzt.
+
+Die Auswertung vergleicht zwei getrennte Messreihen. Ein Ergebnis gilt nur dann als reproduzierbar, wenn dieselbe Konfiguration dieselben Eingaben und dieselben Grenzwerte verwendet. Dieser Text ist eine festgehaltene Held-out-Fixture für die Perplexity-Messung und keine Trainingsquelle.

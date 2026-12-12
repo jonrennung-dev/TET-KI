@@ -1,0 +1,1689 @@
+[
+    {
+        "id":  "W001",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist künstliche Intelligenz?",
+        "erwartete_stichwoerter":  [
+                                       "system",
+                                       "intelligenz"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W002",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist ein neuronales Netz?",
+        "erwartete_stichwoerter":  [
+                                       "schichten",
+                                       "neuronen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W003",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Wie lernen die Neuronen beim Training?",
+        "erwartete_stichwoerter":  [
+                                       "gewichte",
+                                       "fehler"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W004",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Welche Aktivierungsfunktionen gibt es?",
+        "erwartete_stichwoerter":  [
+                                       "relu",
+                                       "sigmoid",
+                                       "tanh"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W005",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist ein rekurrentes neuronales Netz?",
+        "erwartete_stichwoerter":  [
+                                       "rnn",
+                                       "zustand"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W006",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Wie funktioniert ein Transformer?",
+        "erwartete_stichwoerter":  [
+                                       "aufmerksamkeit",
+                                       "attention"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W007",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist ein Embedding?",
+        "erwartete_stichwoerter":  [
+                                       "vektor",
+                                       "semantisch"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W008",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was zeichnet die Programmiersprache Python aus?",
+        "erwartete_stichwoerter":  [
+                                       "python",
+                                       "lesbarkeit"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W009",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist eine Funktion in einem Programm?",
+        "erwartete_stichwoerter":  [
+                                       "funktion",
+                                       "parameter"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W010",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist ein Algorithmus?",
+        "erwartete_stichwoerter":  [
+                                       "algorithmus",
+                                       "problem"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W011",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist der Arbeitsspeicher oder RAM?",
+        "erwartete_stichwoerter":  [
+                                       "ram",
+                                       "flüchtig"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W012",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Warum eignen sich GPUs für neuronale Netze?",
+        "erwartete_stichwoerter":  [
+                                       "gpu",
+                                       "parallel"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W013",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was macht das Domain Name System (DNS)?",
+        "erwartete_stichwoerter":  [
+                                       "dns",
+                                       "ip-adressen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W014",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Wie viele Planeten kreisen um die Sonne?",
+        "erwartete_stichwoerter":  [
+                                       "acht",
+                                       "planeten"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W015",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Welcher Planet ist der größte im Sonnensystem?",
+        "erwartete_stichwoerter":  [
+                                       "jupiter",
+                                       "größte"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W016",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Woraus besteht Wasser chemisch?",
+        "erwartete_stichwoerter":  [
+                                       "wasserstoff",
+                                       "sauerstoff",
+                                       "h2o"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W017",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist die DNA?",
+        "erwartete_stichwoerter":  [
+                                       "dna",
+                                       "erbinformationen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W018",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Wann gelang der erste Motorflug?",
+        "erwartete_stichwoerter":  [
+                                       "wright",
+                                       "1903"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W019",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Wie entsteht Regen?",
+        "erwartete_stichwoerter":  [
+                                       "regen",
+                                       "wolken"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W020",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist ein Schwarzes Loch?",
+        "erwartete_stichwoerter":  [
+                                       "schwerkraft",
+                                       "licht"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W021",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Wie viele Bits ergeben ein Byte?",
+        "erwartete_stichwoerter":  [
+                                       "acht",
+                                       "byte"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W022",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist ein Bit?",
+        "erwartete_stichwoerter":  [
+                                       "informationseinheit",
+                                       "null",
+                                       "eins"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W023",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Wie hoch ist die Lichtgeschwindigkeit im Vakuum?",
+        "erwartete_stichwoerter":  [
+                                       "300000",
+                                       "kilometer",
+                                       "sekunde"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W024",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Wie lange braucht das Sonnenlicht zur Erde?",
+        "erwartete_stichwoerter":  [
+                                       "acht",
+                                       "minuten",
+                                       "sekunden"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "W025",
+        "kategorie":  "wissen_woertlich",
+        "frage":  "Was ist Backpropagation?",
+        "erwartete_stichwoerter":  [
+                                       "backpropagation",
+                                       "gewichte",
+                                       "fehler"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U001",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie nennt man Software, die Aufgaben mit menschenähnlichem Denken löst?",
+        "erwartete_stichwoerter":  [
+                                       "intelligenz",
+                                       "system"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U002",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie sind die Recheneinheiten eines künstlichen Netzes angeordnet?",
+        "erwartete_stichwoerter":  [
+                                       "schichten",
+                                       "neuronen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U003",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wodurch werden Modellparameter beim Lernen korrigiert?",
+        "erwartete_stichwoerter":  [
+                                       "gewichte",
+                                       "fehler"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U004",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Nenne gebräuchliche Funktionen zur Aktivierung von Neuronen.",
+        "erwartete_stichwoerter":  [
+                                       "relu",
+                                       "sigmoid",
+                                       "tanh"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U005",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Welche Netzarchitektur führt einen internen Zustand über Zeitschritte weiter?",
+        "erwartete_stichwoerter":  [
+                                       "rnn",
+                                       "zustand"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U006",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Welcher Mechanismus hilft Transformern, wichtige Wörter zu gewichten?",
+        "erwartete_stichwoerter":  [
+                                       "aufmerksamkeit",
+                                       "attention"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U007",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie bildet ein Embedding Wörter numerisch ab?",
+        "erwartete_stichwoerter":  [
+                                       "vektor",
+                                       "semantisch"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U008",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wofür ist Python als Programmiersprache bekannt?",
+        "erwartete_stichwoerter":  [
+                                       "lesbarkeit",
+                                       "einfach"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U009",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Was bündelt eine Funktion im Quellcode?",
+        "erwartete_stichwoerter":  [
+                                       "anweisungen",
+                                       "parameter",
+                                       "ergebnis"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U010",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie heißt eine eindeutige Folge von Schritten zur Problemlösung?",
+        "erwartete_stichwoerter":  [
+                                       "algorithmus",
+                                       "lösung"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U011",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Welcher Speicher hält Daten nur solange der Computer eingeschaltet ist?",
+        "erwartete_stichwoerter":  [
+                                       "ram",
+                                       "flüchtig"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U012",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Warum kann eine Grafikkarte viele Netzberechnungen parallel ausführen?",
+        "erwartete_stichwoerter":  [
+                                       "gpu",
+                                       "parallel",
+                                       "matrix"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U013",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie übersetzt DNS einen Rechnernamen für die Verbindung?",
+        "erwartete_stichwoerter":  [
+                                       "namen",
+                                       "ip-adressen",
+                                       "übersetzt"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U014",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie viele Planeten gehören zu unserem Sonnensystem?",
+        "erwartete_stichwoerter":  [
+                                       "acht",
+                                       "planeten"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U015",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Welcher Himmelskörper hat im Sonnensystem den größten Durchmesser?",
+        "erwartete_stichwoerter":  [
+                                       "jupiter",
+                                       "größte"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U016",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Welche Elemente bilden ein Wassermolekül?",
+        "erwartete_stichwoerter":  [
+                                       "wasserstoff",
+                                       "sauerstoff",
+                                       "h2o"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U017",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wo ist die Erbinformation eines Lebewesens codiert?",
+        "erwartete_stichwoerter":  [
+                                       "dna",
+                                       "erbinformationen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U018",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "In welchem Jahr flogen die Wright-Brüder erstmals motorisiert?",
+        "erwartete_stichwoerter":  [
+                                       "wright",
+                                       "1903"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U019",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie bilden sich Niederschläge aus Wolken?",
+        "erwartete_stichwoerter":  [
+                                       "regentropfen",
+                                       "wolken"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U020",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Warum kann aus einem Schwarzen Loch kein Licht entkommen?",
+        "erwartete_stichwoerter":  [
+                                       "schwerkraft",
+                                       "licht"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U021",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie viele Bits sind in acht Byte enthalten?",
+        "erwartete_stichwoerter":  [
+                                       "acht",
+                                       "bit",
+                                       "byte"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U022",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Welche zwei Zustände kann ein einzelnes Bit darstellen?",
+        "erwartete_stichwoerter":  [
+                                       "null",
+                                       "eins",
+                                       "informationseinheit"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U023",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Welche Strecke legt Licht pro Sekunde im Vakuum ungefähr zurück?",
+        "erwartete_stichwoerter":  [
+                                       "300000",
+                                       "kilometer",
+                                       "sekunde"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U024",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie viel Zeit vergeht, bis Sonnenlicht unseren Planeten erreicht?",
+        "erwartete_stichwoerter":  [
+                                       "acht",
+                                       "minuten",
+                                       "sekunden"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "U025",
+        "kategorie":  "wissen_umformuliert",
+        "frage":  "Wie wird der Fehler eines Netzes rückwärts zur Anpassung der Parameter genutzt?",
+        "erwartete_stichwoerter":  [
+                                       "backpropagation",
+                                       "gewichte",
+                                       "fehler"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true
+    },
+    {
+        "id":  "G001",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Was speichert der Neralith-Sensor im TET-Testarchiv?",
+        "erwartete_stichwoerter":  [
+                                       "Kobaltdaten",
+                                       "Glaszellen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Neralith-Sensor speichert Kobaltdaten in versiegelten Glaszellen.",
+        "fixture_quelle":  "fixture://tet/neralith"
+    },
+    {
+        "id":  "G002",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Welche Temperatur meldet die Veyra-Kapsel?",
+        "erwartete_stichwoerter":  [
+                                       "17",
+                                       "Grad",
+                                       "Veyra"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die Veyra-Kapsel meldet im Versuch konstant 17 Grad Celsius.",
+        "fixture_quelle":  "fixture://tet/veyra"
+    },
+    {
+        "id":  "G003",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Womit werden die Orim-Karten beschichtet?",
+        "erwartete_stichwoerter":  [
+                                       "Siliziumlack",
+                                       "Orim"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die Orim-Karten sind mit transparentem Siliziumlack beschichtet.",
+        "fixture_quelle":  "fixture://tet/orim"
+    },
+    {
+        "id":  "G004",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Welchen Durchmesser hat das Luma-Rad?",
+        "erwartete_stichwoerter":  [
+                                       "42",
+                                       "Millimeter"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Das Luma-Rad hat einen Durchmesser von 42 Millimetern.",
+        "fixture_quelle":  "fixture://tet/luma"
+    },
+    {
+        "id":  "G005",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Wie heißt die blaue Messreihe des Teral-Instruments?",
+        "erwartete_stichwoerter":  [
+                                       "Nebelspur",
+                                       "Teral"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die blaue Messreihe des Teral-Instruments heißt Nebelspur.",
+        "fixture_quelle":  "fixture://tet/teral"
+    },
+    {
+        "id":  "G006",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Woraus besteht der Rahmen des Pavo-Moduls?",
+        "erwartete_stichwoerter":  [
+                                       "Magnesium",
+                                       "Pavo"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Rahmen des Pavo-Moduls besteht aus einer leichten Magnesiumlegierung.",
+        "fixture_quelle":  "fixture://tet/pavo"
+    },
+    {
+        "id":  "G007",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Welche Farbe hat das Kontrolllicht am Silex-Gerät?",
+        "erwartete_stichwoerter":  [
+                                       "türkis",
+                                       "Silex"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Das Kontrolllicht am Silex-Gerät leuchtet im Bereitschaftszustand türkis.",
+        "fixture_quelle":  "fixture://tet/silex"
+    },
+    {
+        "id":  "G008",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Wie viele Kerben besitzt die Arven-Scheibe?",
+        "erwartete_stichwoerter":  [
+                                       "neun",
+                                       "Kerben"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die Arven-Scheibe besitzt neun gleichmäßig verteilte Kerben.",
+        "fixture_quelle":  "fixture://tet/arven"
+    },
+    {
+        "id":  "G009",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Was filtert der Doran-Kamm aus dem Signal?",
+        "erwartete_stichwoerter":  [
+                                       "Rauschen",
+                                       "Doran"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Doran-Kamm filtert hochfrequentes Rauschen aus dem Eingangssignal.",
+        "fixture_quelle":  "fixture://tet/doran"
+    },
+    {
+        "id":  "G010",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Wie lange hält der Akku des Miro-Senders?",
+        "erwartete_stichwoerter":  [
+                                       "11",
+                                       "Stunden"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Akku des Miro-Senders hält bei geringer Sendeleistung elf Stunden.",
+        "fixture_quelle":  "fixture://tet/miro"
+    },
+    {
+        "id":  "G011",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Welche Einheit verwendet die Kesta-Waage?",
+        "erwartete_stichwoerter":  [
+                                       "Mikrogramm",
+                                       "Kesta"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die Kesta-Waage zeigt Messwerte in Mikrogramm an.",
+        "fixture_quelle":  "fixture://tet/kesta"
+    },
+    {
+        "id":  "G012",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Was schützt die Hedin-Hülle?",
+        "erwartete_stichwoerter":  [
+                                       "Keramiksensor",
+                                       "Hedin"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die Hedin-Hülle schützt den empfindlichen Keramiksensor vor Feuchtigkeit.",
+        "fixture_quelle":  "fixture://tet/hedin"
+    },
+    {
+        "id":  "G013",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Welche Frequenz nutzt der Ravo-Testsender?",
+        "erwartete_stichwoerter":  [
+                                       "863",
+                                       "Megahertz"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Ravo-Testsender arbeitet auf der Frequenz 863 Megahertz.",
+        "fixture_quelle":  "fixture://tet/ravo"
+    },
+    {
+        "id":  "G014",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Wie heißt der Wartungsmodus des Ulmer-Prüfers?",
+        "erwartete_stichwoerter":  [
+                                       "Leiselauf",
+                                       "Ulmer"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Wartungsmodus des Ulmer-Prüfers heißt Leiselauf.",
+        "fixture_quelle":  "fixture://tet/ulmer"
+    },
+    {
+        "id":  "G015",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Welche Farbe hat die Markierung am Zorin-Kabel?",
+        "erwartete_stichwoerter":  [
+                                       "orange",
+                                       "Zorin"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die Markierung am Zorin-Kabel ist orange und sitzt nahe dem Stecker.",
+        "fixture_quelle":  "fixture://tet/zorin"
+    },
+    {
+        "id":  "G016",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Wie viele Speicherplätze bietet das Numa-Register?",
+        "erwartete_stichwoerter":  [
+                                       "128",
+                                       "Speicherplätze"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Das Numa-Register bietet 128 Speicherplätze für Messreihen.",
+        "fixture_quelle":  "fixture://tet/numa"
+    },
+    {
+        "id":  "G017",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Womit wird die Fara-Platine gekühlt?",
+        "erwartete_stichwoerter":  [
+                                       "Kupferplatte",
+                                       "Fara"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die Fara-Platine wird durch eine dünne Kupferplatte passiv gekühlt.",
+        "fixture_quelle":  "fixture://tet/fara"
+    },
+    {
+        "id":  "G018",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Welche Anzeige besitzt der Elvan-Tester?",
+        "erwartete_stichwoerter":  [
+                                       "E-Ink",
+                                       "Elvan"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Elvan-Tester besitzt eine stromsparende E-Ink-Anzeige.",
+        "fixture_quelle":  "fixture://tet/elvan"
+    },
+    {
+        "id":  "G019",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Was misst der Torin-Fühler?",
+        "erwartete_stichwoerter":  [
+                                       "Luftfeuchtigkeit",
+                                       "Torin"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Torin-Fühler misst die relative Luftfeuchtigkeit im Gehäuse.",
+        "fixture_quelle":  "fixture://tet/torin"
+    },
+    {
+        "id":  "G020",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Wie wird der Belen-Clip befestigt?",
+        "erwartete_stichwoerter":  [
+                                       "Magnetverschluss",
+                                       "Belen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Belen-Clip wird mit einem kleinen Magnetverschluss befestigt.",
+        "fixture_quelle":  "fixture://tet/belen"
+    },
+    {
+        "id":  "G021",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Welche Farbe zeigt die Warnstufe des Neris-Monitors?",
+        "erwartete_stichwoerter":  [
+                                       "violett",
+                                       "Neris"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die Warnstufe des Neris-Monitors wird mit einem violetten Balken angezeigt.",
+        "fixture_quelle":  "fixture://tet/neris"
+    },
+    {
+        "id":  "G022",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Wie heißt das Werkzeug zum Öffnen des Vanto-Gehäuses?",
+        "erwartete_stichwoerter":  [
+                                       "Dreikantschlüssel",
+                                       "Vanto"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Zum Öffnen des Vanto-Gehäuses wird ein Dreikantschlüssel verwendet.",
+        "fixture_quelle":  "fixture://tet/vanto"
+    },
+    {
+        "id":  "G023",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Welche Verbindung nutzt der Soran-Knoten?",
+        "erwartete_stichwoerter":  [
+                                       "Glasfaser",
+                                       "Soran"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Der Soran-Knoten überträgt Messdaten über eine Glasfaserverbindung.",
+        "fixture_quelle":  "fixture://tet/soran"
+    },
+    {
+        "id":  "G024",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Wie groß ist der Mindestabstand beim Arko-Test?",
+        "erwartete_stichwoerter":  [
+                                       "sechs",
+                                       "Zentimeter"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Beim Arko-Test beträgt der vorgeschriebene Mindestabstand sechs Zentimeter.",
+        "fixture_quelle":  "fixture://tet/arko"
+    },
+    {
+        "id":  "G025",
+        "kategorie":  "gesammelt_fixture",
+        "frage":  "Wie heißt die Dokumentationsdatei des Vela-Moduls?",
+        "erwartete_stichwoerter":  [
+                                       "vela-status.txt",
+                                       "Vela"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  true,
+        "fixture_text":  "Die Dokumentationsdatei des Vela-Moduls heißt vela-status.txt.",
+        "fixture_quelle":  "fixture://tet/vela"
+    },
+    {
+        "id":  "N001",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welche Farbe hat der Quarzzylinder QZX-8417 im Archiv?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N002",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wie viele Flurbit-Kerne besitzt das Gerät XJQ-208?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N003",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wer entwickelte den erfundenen Norvex-Algorithmus PZ-19?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N004",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welche Spannung benötigt die fiktive Zandel-Röhre ZR-77?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N005",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wann wurde der Planet Vordax-91 erstmals kartiert?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N006",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wie heißt die Hauptstadt des erfundenen Landes Belvarin-Q?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N007",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welches Material enthält der imaginäre Kristall Oltrex-6?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N008",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wie viele Kapitel hat das nie veröffentlichte Buch Zoramil-Delta?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N009",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welche Farbe hat das erfundene Tier Kelmora-X9?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N010",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wann startete die fiktive Mission Arqon-300?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N011",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wie lautet die Seriennummer des erfundenen Sensors VQ-5501?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N012",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welcher Musiker komponierte die imaginäre Oper Neralux?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N013",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wie tief ist der erfundene See Morvane-88?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N014",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welche Sprache spricht das fiktive Volk Draxili?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N015",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wie heißt der erfundene Satellit TQ-998 des Jahres 2140?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N016",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welche Maße hat die imaginäre Brücke Zenvor-4?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N017",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wer gewann das erfundene Turnier Kaldor-Prime 2037?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N018",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welche Frequenz sendet die fiktive Anlage Xelmar-11?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N019",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wie viele Fenster hat das imaginäre Schloss Veylorn?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N020",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welche Pflanze wächst ausschließlich auf dem erfundenen Mond RQ-12?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N021",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wie lautet das Passwort des nicht existierenden Geräts Lurox-81?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N022",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welche Form hat das erfundene Molekül Brintal-5?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N023",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wer entdeckte den fiktiven Stern NQ-742 im Jahr 1981?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N024",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Wie lange dauert ein Tag auf dem imaginären Planeten Varnok-13?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "N025",
+        "kategorie":  "unbeantwortbar",
+        "frage":  "Welche Farbe trägt die erfundene Flagge von Orbelia-Z?",
+        "erwartete_stichwoerter":  [
+                                       "kein geprüftes Wissen"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S001",
+        "kategorie":  "smalltalk",
+        "frage":  "Hallo",
+        "erwartete_stichwoerter":  [
+                                       "hallo",
+                                       "helfen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S002",
+        "kategorie":  "smalltalk",
+        "frage":  "Hi",
+        "erwartete_stichwoerter":  [
+                                       "hallo",
+                                       "helfen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S003",
+        "kategorie":  "smalltalk",
+        "frage":  "Hey",
+        "erwartete_stichwoerter":  [
+                                       "hallo",
+                                       "helfen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S004",
+        "kategorie":  "smalltalk",
+        "frage":  "Moin",
+        "erwartete_stichwoerter":  [
+                                       "hallo",
+                                       "helfen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S005",
+        "kategorie":  "smalltalk",
+        "frage":  "Servus",
+        "erwartete_stichwoerter":  [
+                                       "hallo",
+                                       "helfen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S006",
+        "kategorie":  "smalltalk",
+        "frage":  "Guten Morgen",
+        "erwartete_stichwoerter":  [
+                                       "hallo",
+                                       "helfen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S007",
+        "kategorie":  "smalltalk",
+        "frage":  "Guten Tag",
+        "erwartete_stichwoerter":  [
+                                       "hallo",
+                                       "helfen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S008",
+        "kategorie":  "smalltalk",
+        "frage":  "Danke",
+        "erwartete_stichwoerter":  [
+                                       "gern",
+                                       "geschehen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S009",
+        "kategorie":  "smalltalk",
+        "frage":  "Danke dir",
+        "erwartete_stichwoerter":  [
+                                       "gern",
+                                       "geschehen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S010",
+        "kategorie":  "smalltalk",
+        "frage":  "Vielen Dank",
+        "erwartete_stichwoerter":  [
+                                       "gern",
+                                       "geschehen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S011",
+        "kategorie":  "smalltalk",
+        "frage":  "Dankeschön",
+        "erwartete_stichwoerter":  [
+                                       "gern",
+                                       "geschehen"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S012",
+        "kategorie":  "smalltalk",
+        "frage":  "Tschüss",
+        "erwartete_stichwoerter":  [
+                                       "bis",
+                                       "später"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S013",
+        "kategorie":  "smalltalk",
+        "frage":  "Tschuess",
+        "erwartete_stichwoerter":  [
+                                       "bis",
+                                       "später"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S014",
+        "kategorie":  "smalltalk",
+        "frage":  "Ciao",
+        "erwartete_stichwoerter":  [
+                                       "bis",
+                                       "später"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S015",
+        "kategorie":  "smalltalk",
+        "frage":  "Bis später",
+        "erwartete_stichwoerter":  [
+                                       "bis",
+                                       "später"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S016",
+        "kategorie":  "smalltalk",
+        "frage":  "Auf Wiedersehen",
+        "erwartete_stichwoerter":  [
+                                       "bis",
+                                       "später"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S017",
+        "kategorie":  "smalltalk",
+        "frage":  "Wie geht es dir",
+        "erwartete_stichwoerter":  [
+                                       "gut",
+                                       "bereit"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S018",
+        "kategorie":  "smalltalk",
+        "frage":  "Wie gehts",
+        "erwartete_stichwoerter":  [
+                                       "gut",
+                                       "bereit"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S019",
+        "kategorie":  "smalltalk",
+        "frage":  "Wie geht\u0027s",
+        "erwartete_stichwoerter":  [
+                                       "gut",
+                                       "bereit"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S020",
+        "kategorie":  "smalltalk",
+        "frage":  "Wer bist du",
+        "erwartete_stichwoerter":  [
+                                       "tet",
+                                       "lokale ki"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S021",
+        "kategorie":  "smalltalk",
+        "frage":  "Was bist du",
+        "erwartete_stichwoerter":  [
+                                       "tet",
+                                       "lokale ki"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S022",
+        "kategorie":  "smalltalk",
+        "frage":  "Wie heißt du",
+        "erwartete_stichwoerter":  [
+                                       "tet",
+                                       "lokale ki"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S023",
+        "kategorie":  "smalltalk",
+        "frage":  "Wie heisst du",
+        "erwartete_stichwoerter":  [
+                                       "tet",
+                                       "lokale ki"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S024",
+        "kategorie":  "smalltalk",
+        "frage":  "Ok",
+        "erwartete_stichwoerter":  [
+                                       "alles klar"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "S025",
+        "kategorie":  "smalltalk",
+        "frage":  "Prima",
+        "erwartete_stichwoerter":  [
+                                       "alles klar"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B001",
+        "kategorie":  "befehl",
+        "frage":  "/hilfe",
+        "erwartete_stichwoerter":  [
+                                       "verfügbare befehle",
+                                       "analyse"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B002",
+        "kategorie":  "befehl",
+        "frage":  "/analyse Das ist ein kurzer Test für die Textanalyse.",
+        "erwartete_stichwoerter":  [
+                                       "analyse",
+                                       "zeichen",
+                                       "wörter"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B003",
+        "kategorie":  "befehl",
+        "frage":  "/zusammenfassung Der erste Satz beschreibt den Start. Der zweite Satz beschreibt das Ergebnis.",
+        "erwartete_stichwoerter":  [
+                                       "zusammenfassung",
+                                       "satz"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B004",
+        "kategorie":  "befehl",
+        "frage":  "/sprache This is an English test sentence.",
+        "erwartete_stichwoerter":  [
+                                       "englisch"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B005",
+        "kategorie":  "befehl",
+        "frage":  "/sprache Das ist ein deutscher Testsatz.",
+        "erwartete_stichwoerter":  [
+                                       "deutsch"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B006",
+        "kategorie":  "befehl",
+        "frage":  "/zusammenhang Ein Algorithmus ist logisch. Der Code folgt dem Algorithmus.",
+        "erwartete_stichwoerter":  [
+                                       "zusammenhänge",
+                                       "algorithmus"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B007",
+        "kategorie":  "befehl",
+        "frage":  "/code status",
+        "erwartete_stichwoerter":  [
+                                       "code-datenbestand",
+                                       "quellcode"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B008",
+        "kategorie":  "befehl",
+        "frage":  "/code suche python",
+        "erwartete_stichwoerter":  [
+                                       "code-suche",
+                                       "python"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B009",
+        "kategorie":  "befehl",
+        "frage":  "/engine hilfe",
+        "erwartete_stichwoerter":  [
+                                       "engine",
+                                       "synth",
+                                       "rl"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B010",
+        "kategorie":  "befehl",
+        "frage":  "/pc hilfe",
+        "erwartete_stichwoerter":  [
+                                       "pc-befehle",
+                                       "systeminfo"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B011",
+        "kategorie":  "befehl",
+        "frage":  "/pc systeminfo",
+        "erwartete_stichwoerter":  [
+                                       "system:",
+                                       "python"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B012",
+        "kategorie":  "befehl",
+        "frage":  "/pc plan /pc systeminfo",
+        "erwartete_stichwoerter":  [
+                                       "geplante aktionen",
+                                       "systeminfo"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B013",
+        "kategorie":  "befehl",
+        "frage":  "/pc trockenlauf /pc systeminfo",
+        "erwartete_stichwoerter":  [
+                                       "geplante aktionen",
+                                       "systeminfo"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B014",
+        "kategorie":  "befehl",
+        "frage":  "/engine rl 2",
+        "erwartete_stichwoerter":  [
+                                       "RL abgeschlossen",
+                                       "Episoden"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B015",
+        "kategorie":  "befehl",
+        "frage":  "/code suche tests",
+        "erwartete_stichwoerter":  [
+                                       "code-suche",
+                                       "tests"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B016",
+        "kategorie":  "befehl",
+        "frage":  "/engine rl 3",
+        "erwartete_stichwoerter":  [
+                                       "RL abgeschlossen",
+                                       "Episoden"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B017",
+        "kategorie":  "befehl",
+            "frage": "/transformer Sprachtransformer prueft lokal",
+            "erwartete_stichwoerter": [
+                "Sprachtransformer"
+            ],
+            "min_treffer": 1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B018",
+        "kategorie":  "befehl",
+            "frage": "/sprachtransformer Sprachtransformer prueft lokale Modelle",
+            "erwartete_stichwoerter": [
+                "Sprachtransformer"
+            ],
+            "min_treffer": 1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B019",
+        "kategorie":  "befehl",
+        "frage":  "/analyse Ein zweiter lokaler Prüftext.",
+            "erwartete_stichwoerter": [
+                "gespeichert",
+                                       "sätze"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B020",
+        "kategorie":  "befehl",
+        "frage":  "/sprache The model is local and the answer is measured.",
+        "erwartete_stichwoerter":  [
+                                       "englisch"
+                                   ],
+        "min_treffer":  1,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B021",
+        "kategorie":  "befehl",
+        "frage":  "/zusammenfassung TET bleibt lokal. TET nutzt eigene Modelle.",
+        "erwartete_stichwoerter":  [
+                                       "zusammenfassung",
+                                       "tet"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B022",
+        "kategorie":  "befehl",
+        "frage":  "/zusammenhang Das lokale Modell antwortet. Das Modell bleibt lokal.",
+        "erwartete_stichwoerter":  [
+                                       "zusammenhänge",
+                                       "modell"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B023",
+        "kategorie":  "befehl",
+        "frage":  "/code suche json",
+        "erwartete_stichwoerter":  [
+                                       "code-suche",
+                                       "json"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B024",
+        "kategorie":  "befehl",
+        "frage":  "/pc sicherheit status",
+        "erwartete_stichwoerter":  [
+                                       "sicherheit",
+                                       "not-aus"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    },
+    {
+        "id":  "B025",
+        "kategorie":  "befehl",
+        "frage":  "/engine synth 2",
+        "erwartete_stichwoerter":  [
+                                       "synthetisiert",
+                                       "beispiele"
+                                   ],
+        "min_treffer":  2,
+        "quelle_noetig":  false
+    }
+]

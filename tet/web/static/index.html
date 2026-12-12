@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TET | Lokaler Chat</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-layout" id="app-layout">
+        <!-- SIDEBAR (218px wie in MainWindow._build_ui) -->
+        <aside class="sidebar" id="sidebar">
+            <div class="brand-frame">
+                <div class="brand" id="brand">TET AI WORKSPACE</div>
+                <div class="brand-sub" id="brand-sub">● Lokale Modelle · Privat</div>
+            </div>
+
+            <button class="btn-new-chat" id="btn-new-chat">+  Neuer Chat</button>
+
+            <div class="nav-frame">
+                <button class="btn-nav" data-page="dashboard" id="nav-btn-dashboard">
+                    ⌂  Übersicht
+                </button>
+                <button class="btn-nav active" data-page="chat" id="nav-btn-chat">
+                    ▣  Chat-Bereich
+                </button>
+            </div>
+
+            <div class="tools-frame">
+                <button class="btn-tool" data-page="profile" id="nav-btn-profile">
+                    🧠  Gedächtnis & Profil
+                </button>
+                <button class="btn-tool" data-page="training" id="nav-btn-training">
+                    ⚡  Modelltraining
+                </button>
+                <button class="btn-tool" data-page="offenbarung" id="nav-btn-offenbarung">
+                    ✨  Offenbarung
+                </button>
+                <button class="btn-tool" data-page="image" id="nav-btn-image">
+                    🖼️  Bilder & Medien
+                </button>
+                <button class="btn-tool" data-page="graph" id="nav-btn-graph">
+                    🕸️  Wissensgraph
+                </button>
+                <button class="btn-tool" data-page="deck" id="nav-btn-deck">
+                    🃏  Deck
+                </button>
+            </div>
+
+            <div class="history-header-row">
+                <div class="history-header" id="history-header">PROJEKTVERLAUF</div>
+                <div class="history-actions">
+                    <button class="btn-icon-tiny" id="btn-import-chat" title="Chat-Datei importieren">📥</button>
+                    <button class="btn-icon-tiny" id="btn-undo-chat" title="Letzte Chat-Änderung rückgängig">↺</button>
+                </div>
+            </div>
+
+            <input type="text" class="chat-search" id="chat-search" placeholder="Chats suchen..." autocomplete="off">
+
+            <div class="chat-list" id="chat-list"></div>
+
+            <button class="btn-settings" data-page="settings" id="btn-settings">
+                ⚙  Einstellungen
+            </button>
+        </aside>
+
+        <!-- ZENTRALER STACK (Alle 9 Ansichten) -->
+        <main class="main-stack" id="main-stack">
+
+            <!-- ANSICHT 1: ÜBERSICHT / DASHBOARD -->
+            <section class="page" id="page-dashboard">
+                <div class="page-scroll">
+                    <div class="view-header">
+                        <div class="view-header-text">
+                            <div class="view-tag">AI WORKSPACE</div>
+                            <h1 class="view-title">Lokale KI-Übersicht</h1>
+                            <div class="view-sub">Modelle, Daten und Trainingsläufe an einem Ort verwalten.</div>
+                        </div>
+                        <div class="dashboard-status-chip" id="dashboard-status">RNN bereit · Transformer bereit</div>
+                    </div>
+
+                    <!-- 4 Karten im 2x2 Grid -->
+                    <div class="dash-grid">
+                        <div class="dash-card">
+                            <div class="card-title">KI-Modelle & Neuronen</div>
+                            <div class="card-sub">Neuronales Basis-RNN & Sprachtransformer</div>
+                            <div class="card-detail" id="dash-models-detail">⚡ Basis-RNN: Bereit
+🔮 Transformer: Bereit</div>
+                            <div class="card-btn-row">
+                                <button class="btn-card-action" data-nav="training">⚡  RNN trainieren</button>
+                                <button class="btn-card-action-trans" data-nav="training">🔮  Transformer trainieren</button>
+                            </div>
+                        </div>
+
+                        <div class="dash-card">
+                            <div class="card-title">Daten & Wissen</div>
+                            <div class="card-sub">Lokaler Wissensspeicher</div>
+                            <div class="card-detail">wissen.txt · gelernt.txt · Gespräche · Vektor-Gedächtnis</div>
+                            <div class="card-btn-row">
+                                <button class="btn-card-action" data-nav="profile">Profil und Fakten öffnen  -></button>
+                            </div>
+                        </div>
+
+                        <div class="dash-card">
+                            <div class="card-title">Pipelines</div>
+                            <div class="card-sub">End-to-End Workflow</div>
+                            <div class="card-detail">Textanalyse · Generierung · Vektorgrafiken · Systemsteuerung</div>
+                            <div class="card-btn-row">
+                                <button class="btn-card-action" data-nav="chat">Neuen Chat öffnen  -></button>
+                            </div>
+                        </div>
+
+                        <div class="dash-card">
+                            <div class="card-title">Monitoring</div>
+                            <div class="card-sub">Systemstatus und Diagnose</div>
+                            <div class="card-detail" id="dash-monitoring-detail">Ressourcen werden erfasst...</div>
+                            <div class="card-btn-row">
+                                <button class="btn-card-action" id="btn-refresh-dashboard">Status aktualisieren  -></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Schnellzugriff -->
+                    <div class="quick-frame">
+                        <div class="quick-header">SCHNELLZUGRIFF</div>
+                        <div class="quick-grid">
+                            <button class="btn-quick-action" data-nav="image" style="border-color: #3b82f688;">🖼️  Letztes Bild</button>
+                            <button class="btn-quick-action" data-nav="training" style="border-color: #2563eb88;">⚡  RNN trainieren</button>
+                            <button class="btn-quick-action" data-nav="training" style="border-color: #8b5cf688;">🔮  Transformer</button>
+                            <button class="btn-quick-action" data-nav="profile" style="border-color: #06b6d488;">🧠  Profil & Fakten</button>
+                            <button class="btn-quick-action" data-nav="offenbarung" style="border-color: #f59e0b88;">✨  Offenbarung</button>
+                            <button class="btn-quick-action" data-nav="graph" style="border-color: #a855f788;">🕸️  Wissensgraph</button>
+                            <button class="btn-quick-action" data-nav="deck" style="border-color: #3b82f688;">🃏  Deck öffnen</button>
+                            <button class="btn-quick-action" data-nav="settings" style="border-color: #64748b88;">⚙  Einstellungen</button>
+                        </div>
+                    </div>
+
+                    <!-- System-Checkpoints & Tasks -->
+                    <div class="dash-grid">
+                        <div class="dash-card">
+                            <div class="card-title">Lokale Checkpoints</div>
+                            <div class="dialog-list-box" id="dash-models-list" style="max-height: 150px;"></div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="card-title">Laufende & letzte Aufgaben</div>
+                            <div class="dialog-list-box" id="dash-tasks-list" style="max-height: 150px;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Letzte Aktivität -->
+                    <div class="act-frame">
+                        <div class="act-header">LETZTE AKTIVITÄT</div>
+                        <div class="act-text" id="dash-activity-text">Bereit für eine neue lokale Arbeitssequenz.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ANSICHT 2: CHAT-ARBEITSBEREICH -->
+            <section class="page active" id="page-chat">
+                <!-- Kopfbereich Chat -->
+                <header class="header-frame">
+                    <div class="accent-bar"></div>
+                    <div class="title-box">
+                        <h2 class="header-title" id="header-title">💬 Neuer Chat</h2>
+                        <div class="header-sub" id="header-sub">Lokale Arbeitsumgebung · Auto-Save</div>
+                    </div>
+                    <div class="header-spacer"></div>
+                    <div class="status-chip" id="status-label">Lokal bereit</div>
+                    <button class="btn-header-action" id="btn-open-image" style="display:none;">Letztes Bild öffnen</button>
+                    <button class="btn-header-action" id="btn-preview-image" style="display:none;">Vorschau</button>
+                    <button class="btn-header-action" id="btn-header-speak">🔊 Vorlesen</button>
+                    <button class="btn-header-action-stop" id="btn-header-stop-speak" style="display:none;">⏹ Stopp</button>
+                    <span class="speech-indicator" id="speech-indicator" style="display:none;">🔊 Spricht...</span>
+                    <button class="btn-header-action" id="btn-header-clear">🗑️ Leeren</button>
+                    <button class="btn-header-action active" id="sidebar-toggle" title="Seitenleiste ein-/ausblenden">Seitenleiste</button>
+                </header>
+
+                <!-- Chat-Transkript -->
+                <div class="transcript-container" id="transcript-container">
+                    <!-- Leerer Startzustand -->
+                    <div class="empty-chat-state" id="empty-chat-state">
+                        <div class="hero-brand">TET</div>
+                        <div class="hero-tag">LOKALER ARBEITSRAUM</div>
+                        <div class="hero-sub">Womit möchtest du anfangen?</div>
+                        <div class="hero-actions">
+                            <button class="btn-card-action hero-act-btn" data-prompt="/hilfe" data-autorun="true">Befehle anzeigen</button>
+                            <button class="btn-card-action hero-act-btn" data-prompt="/analyse ">Text analysieren</button>
+                            <button class="btn-card-action hero-act-btn" data-prompt="/zusammenfassung ">Text zusammenfassen</button>
+                        </div>
+                    </div>
+                    <!-- Nachrichtenliste -->
+                    <div class="transcript" id="transcript" style="display:none;"></div>
+                </div>
+
+                <!-- Gedankenanzeige -->
+                <div class="thoughts-label" id="thoughts-label">Bereit für deine Anfrage.</div>
+
+                <!-- Composer / Eingabezeile -->
+                <footer class="composer-frame">
+                    <!-- Pop-Up Schnellbefehle Menü -->
+                    <div class="command-menu" id="command-menu" style="display:none;">
+                        <div class="menu-group">
+                            <div class="menu-group-title">Textanalyse</div>
+                            <div class="menu-item" data-cmd="/analyse ">Analyse (/analyse)</div>
+                            <div class="menu-item" data-cmd="/zusammenfassung ">Zusammenfassung (/zusammenfassung)</div>
+                            <div class="menu-item" data-cmd="/sprache ">Sprache erkennen (/sprache)</div>
+                            <div class="menu-item" data-cmd="/zusammenhang ">Zusammenhänge (/zusammenhang)</div>
+                        </div>
+                        <div class="menu-group">
+                            <div class="menu-group-title">Modelle und Engine</div>
+                            <div class="menu-item" data-cmd="/generiere ">RNN-Text fortsetzen (/generiere)</div>
+                            <div class="menu-item" data-cmd="/transformer ">Transformer (/transformer)</div>
+                            <div class="menu-item" data-cmd="/engine synth ">Engine-Synthese (/engine synth)</div>
+                            <div class="menu-item" data-cmd="/engine rl ">Engine-RL (/engine rl)</div>
+                            <div class="menu-item" data-cmd="/engine train ">Engine-Training (/engine train)</div>
+                        </div>
+                        <div class="menu-group">
+                            <div class="menu-group-title">Daten</div>
+                            <div class="menu-item" data-cmd="/daten status">Datenstatus (/daten status)</div>
+                            <div class="menu-item" data-cmd="/daten statistik ">Statistik (/daten statistik)</div>
+                            <div class="menu-item" data-cmd="/daten komprimieren ">Komprimieren (/daten komprimieren)</div>
+                            <div class="menu-item" data-cmd="/daten entpacken ">Entpacken (/daten entpacken)</div>
+                            <div class="menu-item" data-cmd="/daten cache leeren">Cache leeren (/daten cache leeren)</div>
+                        </div>
+                        <div class="menu-group">
+                            <div class="menu-group-title">Bilder</div>
+                            <div class="menu-item" data-cmd="/bild ">Bild generieren (/bild)</div>
+                            <div class="menu-item" id="menu-open-image">Letztes Bild öffnen</div>
+                            <div class="menu-item" id="menu-preview-image">Letztes Bild anzeigen</div>
+                        </div>
+                        <div class="menu-group">
+                            <div class="menu-group-title">PC und Suche</div>
+                            <div class="menu-item" data-cmd="/pc hilfe">Systemhilfe (/pc hilfe)</div>
+                            <div class="menu-item" data-cmd="/pc systeminfo">Systeminfo (/pc systeminfo)</div>
+                            <div class="menu-item" data-cmd="/pc apps">Apps (/pc apps)</div>
+                            <div class="menu-item" data-cmd="suche ">Websuche (suche)</div>
+                            <div class="menu-item" data-cmd="/code suche ">Code lokal suchen (/code suche)</div>
+                        </div>
+                    </div>
+
+                    <button class="btn-plus" id="btn-plus" title="Schnellbefehle (+)">+</button>
+                    <textarea class="chat-input" id="chat-input" placeholder="Nachricht an TET eingeben..." rows="1"></textarea>
+                    <button class="btn-send" id="btn-send" title="Senden">Senden  ➤</button>
+                </footer>
+
+                <!-- Chat-Optionen Fußzeile (wie in MainWindow._build_ui) -->
+                <div class="chat-footer">
+                    <label class="footer-checkbox">
+                        <input type="checkbox" id="chk-auto-tools" checked>
+                        <span>Automatische Textauswertung</span>
+                    </label>
+                    <label class="footer-checkbox">
+                        <input type="checkbox" id="chk-auto-speak">
+                        <span>Automatisch vorlesen</span>
+                    </label>
+                    <button class="btn-tool-small" id="btn-footer-speak">Vorlesen</button>
+                    <div class="footer-spacer"></div>
+                    <span class="footer-hint">Enter: Senden  ·  Shift+Enter: Neue Zeile  ·  '+' für Befehle</span>
+                </div>
+            </section>
+
+            <!-- ANSICHT 3: GEDÄCHTNIS & PROFIL -->
+            <section class="page" id="page-profile">
+                <div class="page-scroll">
+                    <div class="view-header">
+                        <div class="view-header-text">
+                            <div class="view-tag">PERSONALISIERUNG</div>
+                            <h1 class="view-title">Lokales Gedächtnis & Profil</h1>
+                            <div class="view-sub">Fakten, Interessen und Notizen lokal verwalten, bearbeiten und zurücksetzen.</div>
+                        </div>
+                        <div class="view-actions-right">
+                            <button class="btn-tool" id="btn-memory-undo">↺ Rückgängig</button>
+                            <button class="btn-card-action" id="btn-save-profile">💾 Profil speichern</button>
+                            <button class="btn-tool" id="btn-reset-memory" style="color: #ef4444; border-color: #7f1d1d;">Gedächtnis zurücksetzen</button>
+                        </div>
+                    </div>
+
+                    <div class="profile-layout-grid">
+                        <!-- Linke Karte: Benutzer-Profil -->
+                        <div class="dash-card">
+                            <div class="card-title">Benutzer-Profil</div>
+                            <div class="profile-details-box" id="profile-details-box">Lädt Profil...</div>
+
+                            <div class="settings-row" style="margin-top: 6px;">
+                                <label>Name:</label>
+                                <input type="text" id="profile-name-input" class="dialog-input" placeholder="Dein Name...">
+                            </div>
+                            <div class="settings-row">
+                                <label>Wohnort:</label>
+                                <input type="text" id="profile-location-input" class="dialog-input" placeholder="Wohnort...">
+                            </div>
+
+                            <div class="card-title" style="margin-top: 8px;">Interessen</div>
+                            <div class="tags-container" id="profile-interests-container"></div>
+                            <div class="profile-add-row">
+                                <input type="text" id="profile-interest-input" class="dialog-input" placeholder="Neues Interesse hinzufügen..." style="flex:1;">
+                                <button class="btn-card-action" id="btn-add-interest">+ Hinzufügen</button>
+                            </div>
+                        </div>
+
+                        <!-- Rechte Karte: Fakten & Notizen (mit Bearbeiten / Löschen) -->
+                        <div class="dash-card">
+                            <div class="card-title">Gespeicherte Fakten & Notizen</div>
+                            <div class="dialog-list-box" id="profile-entries-list" style="flex:1; min-height: 240px; max-height: 360px;"></div>
+
+                            <div class="profile-add-row" style="margin-top: 8px;">
+                                <select id="profile-entry-kind" class="dialog-select">
+                                    <option value="fakt">Fakt</option>
+                                    <option value="notiz">Notiz</option>
+                                </select>
+                                <input type="text" id="profile-fact-category" class="dialog-input" style="max-width: 110px;" placeholder="Kategorie">
+                                <input type="text" id="profile-fact-text" class="dialog-input" style="flex:1;" placeholder="Neuer Eintrag...">
+                                <button class="btn-card-action" id="btn-add-fact">+ Speichern</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ANSICHT 4: MODELLTRAINING -->
+            <section class="page" id="page-training">
+                <div class="page-scroll">
+                    <div class="view-header">
+                        <div class="view-header-text">
+                            <div class="view-tag" style="color: #c084fc;">NEURONALE NETZE</div>
+                            <h1 class="view-title">Lokales Modelltraining</h1>
+                            <div class="view-sub">Das Training speichert einen neuen Kandidaten unter engine_modelle/candidates. Originalgewichte werden nicht aktiviert oder überschrieben.</div>
+                        </div>
+                        <div class="dashboard-status-chip" id="training-status-chip">Bereit</div>
+                    </div>
+
+                    <div class="dash-card">
+                        <div class="training-params-row">
+                            <label>Modus:</label>
+                            <select id="train-model-type" class="dialog-select">
+                                <option value="torch" selected>🔮 Torch-Kandidat (PyTorch)</option>
+                                <option value="transformer">🧠 Sprachtransformer (Lokal)</option>
+                                <option value="rnn">⚡ Basis-RNN</option>
+                            </select>
+
+                            <span id="train-torch-size-wrap" style="display:inline-flex; align-items:center; gap:6px;">
+                                <label>Modellgröße:</label>
+                                <select id="train-torch-size" class="dialog-select">
+                                    <option value="nano" selected>nano</option>
+                                    <option value="small">small</option>
+                                    <option value="medium">medium</option>
+                                    <option value="large">large</option>
+                                </select>
+                            </span>
+
+                            <label>Epochen:</label>
+                            <input type="number" id="train-epochs-input" class="dialog-input" value="5" min="1" max="100" style="width: 72px;">
+
+                            <div class="footer-spacer"></div>
+                            <button class="btn-send" id="tp-start-btn">Kandidatentraining starten</button>
+                            <button class="btn-header-action-stop" id="tp-stop-btn" style="display:none;">Training stoppen</button>
+                        </div>
+                        <div id="tp-candidate-label" class="card-sub" style="margin-top:4px;"></div>
+                    </div>
+
+                    <div class="dash-card">
+                        <div class="prog-header-row">
+                            <span id="tp-epoch-lbl" style="font-weight:600; color:var(--text-primary);">Kein Trainingsjob aktiv</span>
+                            <span id="tp-progress-pct" style="color:var(--cyan-highlight); font-weight:600;">0%</span>
+                        </div>
+                        <div class="progress-bar-wrap">
+                            <div class="progress-bar-fill" id="tp-prog-fill" style="width: 0%;"></div>
+                        </div>
+
+                        <div class="metrics-grid">
+                            <div class="metric-card">
+                                <div class="metric-title">AKTUELLER VERLUST (LOSS)</div>
+                                <div class="metric-value" id="tp-loss-val">–</div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-title">VAL-LOSS / PPL</div>
+                                <div class="metric-value" id="tp-val-val">–</div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-title">GENAUIGKEIT (ACCURACY)</div>
+                                <div class="metric-value" id="tp-acc-val">–</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-card" style="flex:1; min-height: 220px;">
+                        <div class="quick-header">TRAININGSPROTOKOLL</div>
+                        <pre class="training-console" id="tp-log-console">Warte auf Trainingsstart...</pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ANSICHT 5: OFFENBARUNG / DATENBESTAND -->
+            <section class="page" id="page-offenbarung">
+                <div class="page-scroll" style="gap: 10px;">
+                    <div class="view-header">
+                        <div class="view-header-text">
+                            <div class="view-tag" style="color: #f59e0b;">STATUS & WISSEN</div>
+                            <h1 class="view-title">Offenbarung · Lokaler Datenbestand</h1>
+                            <div class="view-sub" id="offenbarung-model-status">Lädt Zusammenfassung...</div>
+                        </div>
+                        <div class="view-actions-right">
+                            <button class="btn-tool" id="btn-page-prev" disabled>Zurück</button>
+                            <button class="btn-tool" id="btn-page-next" disabled>Weiter</button>
+                            <button class="btn-card-action" id="btn-offenbarung-refresh">Aktualisieren</button>
+                            <button class="btn-tool" id="btn-import-data-file">Datei hochladen</button>
+                        </div>
+                    </div>
+
+                    <!-- Kategorie-Chips -->
+                    <div class="offenbarung-chips" id="offenbarung-buttons-list"></div>
+
+                    <!-- Split View: Dateibaum + Vorschau/Editor -->
+                    <div class="files-splitter" style="flex: 1; min-height: 360px; height: auto;">
+                        <div class="files-tree" id="files-tree">Lädt...</div>
+                        <div class="files-preview-pane">
+                            <div class="editor-header-bar">
+                                <span class="preview-header" id="files-preview-name" style="margin:0; border:none; padding:0;">Keine Datei ausgewählt</span>
+                                <div class="view-actions-right">
+                                    <span id="files-preview-stats" style="font-size: 8pt; color: var(--text-muted);"></span>
+                                    <button class="btn-card-action" id="btn-save-file" style="display:none;">💾 Änderungen speichern</button>
+                                </div>
+                            </div>
+                            <textarea class="preview-editor-textarea" id="files-preview-body" placeholder="Klicke links auf eine Datei, um ihren Inhalt anzuzeigen oder zu bearbeiten..."></textarea>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ANSICHT 6: BILDER & MEDIEN -->
+            <section class="page" id="page-image">
+                <div class="page-scroll">
+                    <div class="view-header">
+                        <div class="view-header-text">
+                            <div class="view-tag" style="color: #38bdf8;">MEDIEN & GRAFIK</div>
+                            <h1 class="view-title">Bilder-Galerie & Visualisierung</h1>
+                            <div class="view-sub">Lokal generierte SVG-Vektorgrafiken aus Chatsitzungen und Bildbefehlen.</div>
+                        </div>
+                        <div class="image-prompt-row" style="margin-top:0;">
+                            <input type="text" class="dialog-input" id="image-gen-prompt" style="width: 280px;" placeholder="Grafik beschreiben (z. B. Blauer Planet)...">
+                            <button class="btn-card-action" id="btn-generate-image">🎨 Bild generieren</button>
+                        </div>
+                    </div>
+
+                    <div class="image-view-top">
+                        <span id="image-current-path" style="font-size: 8.5pt; color: var(--text-secondary);">Kein Bild geladen</span>
+                        <div class="view-actions-right">
+                            <button class="btn-tool" id="btn-open-image-external">In App öffnen</button>
+                            <button class="btn-tool" id="btn-download-svg">SVG herunterladen</button>
+                        </div>
+                    </div>
+
+                    <div class="image-main-display" id="image-main-display">
+                        <div style="color: var(--text-muted); font-size: 10pt;">Kein Bild geladen. Generiere ein Bild mit /bild oder wähle eines aus der Galerie.</div>
+                    </div>
+
+                    <div class="quick-header" style="margin-top: 6px;">ALLE GESPEICHERTEN BILDER</div>
+                    <div class="image-gallery-grid" id="image-gallery-grid"></div>
+                </div>
+            </section>
+
+            <!-- ANSICHT 7: WISSENSGRAPH (SECOND BRAIN) -->
+            <section class="page" id="page-graph">
+                <div class="header-frame" style="margin: 8px 10px 0 10px;">
+                    <div class="accent-bar" style="background-color: #a855f7;"></div>
+                    <div class="title-box">
+                        <h2 class="header-title">TET – Wissensgraph (Second Brain)</h2>
+                        <div class="header-sub" id="graph-status-bar">0 Cluster | 0 Notizen | 0 Verbindungen</div>
+                    </div>
+                    <div class="header-spacer"></div>
+                    <button class="btn-card-action" id="graph-btn-add-cluster">+ Cluster</button>
+                    <button class="btn-card-action" id="graph-btn-add-card">+ Neue Notiz</button>
+                    <button class="btn-tool" id="graph-btn-auto-layout">Auto-Anordnung</button>
+                    <button class="btn-header-action" id="graph-btn-zoom-in" title="Vergrößern">+</button>
+                    <button class="btn-header-action" id="graph-btn-zoom-out" title="Verkleinern">-</button>
+                    <button class="btn-header-action" id="graph-btn-zoom-reset" title="Zoom 1:1">1:1</button>
+                    <button class="btn-header-action" id="graph-btn-fit" title="Gesamtübersicht">⛶</button>
+                    <button class="btn-tool" id="graph-btn-stats">📊 Statistiken</button>
+                    <button class="btn-tool" id="graph-btn-orphans">🔍 Verwaiste</button>
+                    <button class="btn-tool" id="graph-btn-backups">↺ Backups</button>
+                    <button class="btn-send" id="graph-btn-save" style="padding: 4px 10px;">💾 Speichern</button>
+                </div>
+
+                <div class="graph-3panel-layout">
+                    <!-- Linke Leiste: ClusterSidebar -->
+                    <div class="graph-cluster-sidebar" id="graph-cluster-sidebar">
+                        <div class="sidebar-header-row">
+                            <span class="quick-header" style="font-size: 9pt; color: var(--text-primary); margin: 0;">Clusters</span>
+                            <button class="btn-icon-tiny" id="graph-btn-new-cluster-small" title="Neuer Cluster">+</button>
+                        </div>
+                        <input type="text" id="graph-cluster-search" class="chat-search" placeholder="Cluster suchen...">
+                        <label class="footer-checkbox" style="margin: 2px 0;">
+                            <input type="checkbox" id="graph-visible-only" checked>
+                            <span>Nur sichtbare</span>
+                        </label>
+                        <div class="graph-clusters-list" id="graph-clusters-list"></div>
+                        <div class="graph-sidebar-footer" id="graph-sidebar-stats">0 Cluster | 0 Notizen</div>
+                    </div>
+
+                    <!-- Mitte: GraphCanvas + MiniMap -->
+                    <div class="graph-canvas-container" id="graph-canvas-container">
+                        <canvas id="graph-canvas"></canvas>
+                        <div class="graph-canvas-hint">Ziehen = Bewegen/Pan · Shift+Ziehen = Verbinden · Doppelklick = Bearbeiten/Neu · Mausrad = Zoom</div>
+                        <div class="graph-minimap" id="graph-minimap">
+                            <canvas id="graph-minimap-canvas" width="160" height="120"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Rechte Leiste: NoteEditor -->
+                    <div class="graph-note-editor" id="graph-note-editor">
+                        <div class="editor-header-row">
+                            <span class="quick-header" id="note-editor-mode-label" style="margin:0;">Keine Notiz gewählt</span>
+                            <button class="btn-icon-tiny" id="note-editor-close" title="Auswahl leeren">✕</button>
+                        </div>
+                        <div id="note-editor-cluster-lbl" style="font-size: 8pt; color: var(--text-muted); margin-bottom: 4px;"></div>
+                        <div class="note-editor-body">
+                            <div class="form-group">
+                                <label>Titel</label>
+                                <input type="text" id="note-input-title" class="dialog-input" placeholder="Titel der Notiz...">
+                            </div>
+                            <div class="form-group">
+                                <label>Inhalt</label>
+                                <textarea id="note-input-body" class="dialog-textarea" rows="5" placeholder="Markdown / Notizinhalt..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>Tags (komma-separiert)</label>
+                                <input type="text" id="note-input-tags" class="dialog-input" placeholder="z. B. wichtig, projekt, idee">
+                            </div>
+                            <div class="form-group-row">
+                                <label>Cluster:</label>
+                                <select id="note-select-cluster" class="dialog-select" style="flex:1;"></select>
+                            </div>
+                            <div class="form-group-row">
+                                <label class="footer-checkbox">
+                                    <input type="checkbox" id="note-check-favorite">
+                                    <span>★ Favorit</span>
+                                </label>
+                            </div>
+
+                            <div class="note-links-section">
+                                <div class="quick-header" style="margin-top: 4px;">VERBINDUNGEN DIESER NOTIZ</div>
+                                <div class="note-links-list" id="note-links-list"></div>
+                                <div class="add-link-box">
+                                    <select id="link-relation-type" class="dialog-select">
+                                        <option value="verweist_auf">verweist_auf</option>
+                                        <option value="basiert_auf">basiert_auf</option>
+                                        <option value="gehört_zu">gehört_zu</option>
+                                        <option value="ist_verwandt_mit">ist_verwandt_mit</option>
+                                        <option value="erweitert">erweitert</option>
+                                        <option value="widerspricht">widerspricht</option>
+                                    </select>
+                                    <select id="link-target-card" class="dialog-select"></select>
+                                    <button class="btn-card-action" id="btn-add-link-to-card">+ Link</button>
+                                </div>
+                            </div>
+
+                            <div class="note-editor-buttons">
+                                <button class="btn-send" id="btn-save-note" style="padding: 5px 12px;">Speichern</button>
+                                <button class="btn-tool" id="btn-duplicate-note">Duplizieren</button>
+                                <button class="btn-tool" id="btn-delete-note" style="color: #ef4444; border-color: #7f1d1d;">Löschen</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ANSICHT 8: DECK (KARTENANSICHT wie DeckWindow) -->
+            <section class="page" id="page-deck">
+                <div class="header-frame" style="margin: 8px 10px 0 10px;">
+                    <div class="accent-bar"></div>
+                    <button class="btn-card-action" id="deck-btn-add">Neue Karte</button>
+                    <button class="btn-tool" id="deck-btn-tidy">Aufräumen</button>
+                    <button class="btn-tool" id="deck-btn-reset">Zurücksetzen</button>
+                    <button class="btn-tool" id="deck-btn-camera">Kamera: aus</button>
+                    <label class="footer-checkbox" style="margin-left: 4px;">
+                        <input type="checkbox" id="deck-check-ink">
+                        <span>Ink-Modus</span>
+                    </label>
+                    <label style="font-size: 8.5pt; color: var(--text-secondary);">Label:</label>
+                    <input type="text" id="deck-label-input" class="dialog-input" style="width: 140px;" placeholder="Karte beschriften ...">
+                    <div class="header-spacer"></div>
+                    <span id="deck-status-text" style="font-size: 8pt; color: var(--text-muted);">Maus: ziehen = greifen, Doppelklick = Inline-Editor</span>
+                </div>
+
+                <div class="deck-full-container" id="deck-container">
+                    <canvas id="deck-canvas"></canvas>
+                    <!-- Inline Editor Overlay über der Karte (wie DeckCanvas._show_inline_editor) -->
+                    <div class="deck-inline-editor" id="deck-inline-editor" style="display:none;">
+                        <button class="deck-inline-delete" id="deck-btn-inline-delete" title="Karte löschen">×</button>
+                        <textarea id="deck-inline-textarea" class="deck-inline-textarea" placeholder="Tippe hier ..."></textarea>
+                        <div class="deck-inline-actions">
+                            <span style="font-size: 7.5pt; color: var(--text-muted);">ESC zum Schließen</span>
+                            <button class="btn-card-action" id="deck-btn-inline-close">Fertig</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ANSICHT 9: EINSTELLUNGEN (wie MainWindow._open_settings) -->
+            <section class="page" id="page-settings">
+                <div class="page-scroll">
+                    <div class="view-header">
+                        <div class="view-header-text">
+                            <div class="view-tag">WORKSPACE</div>
+                            <h1 class="view-title">Einstellungen</h1>
+                            <div class="view-sub">Steuere Verhalten, Sprachausgabe, Sicherheit und Darstellung deiner lokalen KI.</div>
+                        </div>
+                    </div>
+
+                    <form class="dash-card" id="full-settings-form">
+                        <div class="card-title">Verhalten & Sprachausgabe</div>
+
+                        <label class="settings-checkbox-row">
+                            <input type="checkbox" id="set-auto-tools">
+                            <span>Automatische Textauswertung (/analyse, /zusammenfassung)</span>
+                        </label>
+                        <label class="settings-checkbox-row">
+                            <input type="checkbox" id="set-auto-speak">
+                            <span>Sprachausgabe automatisch starten</span>
+                        </label>
+
+                        <div class="settings-row">
+                            <label>Stimme (SAPI):</label>
+                            <select id="set-tts-voice" class="dialog-select">
+                                <option value="">System-Standard</option>
+                            </select>
+                        </div>
+
+                        <div class="settings-row">
+                            <label>Sprechtempo (-10 bis +10):</label>
+                            <input type="number" id="set-tts-rate" class="dialog-input" min="-10" max="10" value="0" style="width: 80px;">
+                        </div>
+
+                        <label class="settings-checkbox-row disabled" title="Offline-Spracherkennung wird in einem späteren Meilenstein ergänzt.">
+                            <input type="checkbox" id="set-speech-rec" disabled>
+                            <span>Offline-Spracherkennung (in Entwicklung)</span>
+                        </label>
+
+                        <label class="settings-checkbox-row">
+                            <input type="checkbox" id="set-allow-pc">
+                            <span>Unkritische PC-Aktionen ohne Rückfrage erlauben</span>
+                        </label>
+
+                        <div class="settings-row">
+                            <label>PC-Sicherheit:</label>
+                            <div style="display:flex; align-items:center; gap:8px;">
+                                <span id="set-security-status" style="font-size: 8pt; color: var(--text-secondary);">Prüft...</span>
+                                <button type="button" class="btn-tool" id="btn-toggle-emergency">Not-Aus aktivieren</button>
+                            </div>
+                        </div>
+
+                        <hr class="dialog-divider">
+
+                        <div class="card-title">Erscheinungsbild & Thema</div>
+
+                        <div class="settings-row">
+                            <label>Farbschema:</label>
+                            <select id="set-theme-mode" class="dialog-select">
+                                <option value="dunkel" selected>Dunkel</option>
+                                <option value="hell">Hell</option>
+                            </select>
+                        </div>
+
+                        <div class="settings-row">
+                            <label>Schriftgröße (pt):</label>
+                            <input type="number" id="set-font-size" class="dialog-input" min="8" max="24" value="10" style="width: 80px;">
+                        </div>
+
+                        <div class="settings-row">
+                            <label>Hintergrundfarbe:</label>
+                            <div style="display:flex; align-items:center; gap:8px;">
+                                <input type="color" id="set-bg-color" value="#090d16" class="dialog-color">
+                                <span id="set-bg-color-label" style="font-family:monospace; font-size:8.5pt;">#090d16</span>
+                            </div>
+                        </div>
+
+                        <div class="settings-row">
+                            <label>Akzentfarbe:</label>
+                            <div style="display:flex; align-items:center; gap:8px;">
+                                <input type="color" id="set-accent-color" value="#3b82f6" class="dialog-color">
+                                <span id="set-accent-color-label" style="font-family:monospace; font-size:8.5pt;">#3b82f6</span>
+                            </div>
+                        </div>
+
+                        <div class="settings-row">
+                            <label>Sammler-Kontakt:</label>
+                            <input type="text" id="set-sammler-kontakt" class="dialog-input" style="width: 240px;" placeholder="z. B. tet@example.de">
+                        </div>
+
+                        <div style="display: flex; gap: 8px; margin-top: 10px;">
+                            <button type="button" class="btn-tool" id="btn-reset-colors">Farben auf Standard zurücksetzen</button>
+                            <div class="footer-spacer"></div>
+                            <button type="submit" class="btn-send" style="padding: 8px 18px;">Änderungen speichern</button>
+                        </div>
+                    </form>
+
+                    <!-- Über TET Infobox -->
+                    <div class="dash-card">
+                        <div class="card-title">Über TET</div>
+                        <div class="settings-row" style="margin-top: 4px;">
+                            <label>Version:</label>
+                            <span id="about-version" style="color:var(--text-primary); font-weight:600;">TET 1.0.0</span>
+                        </div>
+                        <div class="settings-row">
+                            <label>Datenverzeichnis:</label>
+                            <code id="about-user-dir" style="color:var(--cyan-highlight); font-size:8.5pt; word-break:break-all;">-</code>
+                        </div>
+                        <div class="settings-row">
+                            <label>Plattform:</label>
+                            <span id="about-platform" style="color:var(--text-secondary);">-</span>
+                        </div>
+                        <p class="dialog-note" style="margin-top: 6px;">
+                            Ein lokaler Desktop- und Web-Assistent. Nutzerdaten bleiben vollständig lokal auf deinem System gespeichert.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- KONTEXTMENÜ FÜR CHATVERLAUF                -->
+    <!-- ========================================== -->
+    <div class="context-menu" id="chat-context-menu" style="display:none;">
+        <div class="menu-item" data-action="open">Öffnen</div>
+        <div class="menu-item" data-action="rename">Umbenennen</div>
+        <div class="menu-item" data-action="pin">Anheften / Lösen</div>
+        <div class="menu-item" data-action="projekt">Projekt zuordnen</div>
+        <div class="menu-item" data-action="ordner">Ordner zuordnen</div>
+        <div class="menu-item" data-action="export">Exportieren</div>
+        <div class="menu-item" data-action="delete" style="color:#ef4444;">Löschen</div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODALE DIALOGE                             -->
+    <!-- ========================================== -->
+
+    <!-- Bild-Vorschau Modal -->
+    <div class="dialog-backdrop" id="dialog-image-preview" style="display:none;">
+        <div class="dialog-window" style="width: 820px; height: 620px;">
+            <div class="dialog-titlebar">
+                <span class="dialog-title">Letztes Bild</span>
+                <button class="dialog-close" data-close="dialog-image-preview">✕</button>
+            </div>
+            <div class="dialog-content image-preview-content">
+                <div class="preview-svg-container" id="preview-svg-container"></div>
+            </div>
+            <div class="dialog-footer">
+                <button class="btn-card-action" id="btn-modal-open-image">In App öffnen</button>
+                <div class="footer-spacer"></div>
+                <button class="btn-tool" data-close="dialog-image-preview">Schließen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bestätigungs-Dialog (PC-Aktionen) -->
+    <div class="dialog-backdrop" id="dialog-confirm" style="display:none;">
+        <div class="dialog-window" style="width: 440px;">
+            <div class="dialog-titlebar">
+                <span class="dialog-title" id="confirm-dialog-title">PC-Aktion bestätigen</span>
+            </div>
+            <div class="dialog-content">
+                <p id="confirm-dialog-message" style="margin-bottom: 8px;">TET möchte eine Aktion ausführen.</p>
+                <div class="confirm-box" id="confirm-dialog-box">
+                    <div><strong>Aktion:</strong> <span id="confirm-action-name"></span></div>
+                    <div><strong>Befehl:</strong> <span id="confirm-command-name"></span></div>
+                </div>
+            </div>
+            <div class="dialog-footer">
+                <button class="btn-send" id="btn-confirm-yes">Ja – ausführen</button>
+                <button class="btn-tool" id="btn-confirm-no">Abbrechen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Neuer Cluster Modal -->
+    <div class="dialog-backdrop" id="dialog-cluster-new" style="display:none;">
+        <div class="dialog-window" style="width: 420px;">
+            <div class="dialog-titlebar">
+                <span class="dialog-title" id="cluster-modal-title">Neuer Cluster</span>
+                <button class="dialog-close" data-close="dialog-cluster-new">✕</button>
+            </div>
+            <div class="dialog-content">
+                <div class="form-group">
+                    <label>Cluster-Name:</label>
+                    <input type="text" id="new-cluster-name" class="dialog-input" placeholder="z. B. Künstliche Intelligenz, Projekte">
+                </div>
+                <div class="form-group" style="margin-top: 10px;">
+                    <label>Cluster-Farbe:</label>
+                    <div style="display:flex; gap:8px; align-items:center; margin-top:4px;">
+                        <input type="color" id="new-cluster-color" value="#3b82f6" class="dialog-color">
+                        <span id="new-cluster-color-val" style="color:var(--text-secondary); font-family:monospace;">#3b82f6</span>
+                    </div>
+                </div>
+            </div>
+            <div class="dialog-footer">
+                <button class="btn-send" id="btn-create-cluster" style="padding:6px 16px;">Speichern</button>
+                <button class="btn-tool" data-close="dialog-cluster-new">Abbrechen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Graph Statistiken Modal -->
+    <div class="dialog-backdrop" id="dialog-graph-stats" style="display:none;">
+        <div class="dialog-window" style="width: 480px;">
+            <div class="dialog-titlebar">
+                <span class="dialog-title">Wissensgraph Statistiken</span>
+                <button class="dialog-close" data-close="dialog-graph-stats">✕</button>
+            </div>
+            <div class="dialog-content">
+                <div class="metrics-grid" style="grid-template-columns: 1fr 1fr;" id="graph-stats-container">
+                    <div class="metric-card">
+                        <div class="metric-title">GESAMTE NOTIZEN</div>
+                        <div class="metric-value" id="stats-total-cards">0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-title">VERBINDUNGEN (LINKS)</div>
+                        <div class="metric-value" id="stats-total-links">0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-title">CLUSTER</div>
+                        <div class="metric-value" id="stats-total-clusters">0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-title">NETZWERK-DICHTE</div>
+                        <div class="metric-value" id="stats-density">0.0</div>
+                    </div>
+                </div>
+                <div class="quick-header" style="margin-top:14px;">HÄUFIGSTE TAGS</div>
+                <div class="tags-container" id="stats-tags-container" style="margin-top:4px;"></div>
+            </div>
+            <div class="dialog-footer">
+                <div class="footer-spacer"></div>
+                <button class="btn-tool" data-close="dialog-graph-stats">Schließen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Verwaiste Notizen Modal -->
+    <div class="dialog-backdrop" id="dialog-graph-orphans" style="display:none;">
+        <div class="dialog-window" style="width: 520px; max-height: 520px;">
+            <div class="dialog-titlebar">
+                <span class="dialog-title">Verwaiste Notizen (ohne Verbindung)</span>
+                <button class="dialog-close" data-close="dialog-graph-orphans">✕</button>
+            </div>
+            <div class="dialog-content" style="max-height: 380px; overflow-y:auto;">
+                <div id="orphans-list" class="dialog-list-box"></div>
+            </div>
+            <div class="dialog-footer">
+                <div class="footer-spacer"></div>
+                <button class="btn-tool" data-close="dialog-graph-orphans">Schließen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Backups Modal -->
+    <div class="dialog-backdrop" id="dialog-graph-backups" style="display:none;">
+        <div class="dialog-window" style="width: 500px;">
+            <div class="dialog-titlebar">
+                <span class="dialog-title">Graph-Sicherung wiederherstellen</span>
+                <button class="dialog-close" data-close="dialog-graph-backups">✕</button>
+            </div>
+            <div class="dialog-content">
+                <p style="margin-bottom:8px; font-size:9pt; color:var(--text-secondary);">Wähle eine automatische Sicherung aus, um den Graphen auf diesen Stand zurückzusetzen:</p>
+                <div class="dialog-list-box" id="graph-backups-list" style="max-height: 280px;"></div>
+            </div>
+            <div class="dialog-footer">
+                <div class="footer-spacer"></div>
+                <button class="btn-tool" data-close="dialog-graph-backups">Schließen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chat Umbenennen Modal -->
+    <div class="dialog-backdrop" id="dialog-chat-rename" style="display:none;">
+        <div class="dialog-window" style="width: 420px;">
+            <div class="dialog-titlebar">
+                <span class="dialog-title">Chat umbenennen</span>
+                <button class="dialog-close" data-close="dialog-chat-rename">✕</button>
+            </div>
+            <div class="dialog-content">
+                <div class="form-group">
+                    <label>Neuer Name:</label>
+                    <input type="text" id="rename-chat-input" class="dialog-input">
+                </div>
+            </div>
+            <div class="dialog-footer">
+                <button class="btn-send" id="btn-save-chat-rename" style="padding:6px 16px;">Umbenennen</button>
+                <button class="btn-tool" data-close="dialog-chat-rename">Abbrechen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chat Gruppe zuweisen Modal -->
+    <div class="dialog-backdrop" id="dialog-chat-group" style="display:none;">
+        <div class="dialog-window" style="width: 420px;">
+            <div class="dialog-titlebar">
+                <span class="dialog-title">Projekt / Ordner zuordnen</span>
+                <button class="dialog-close" data-close="dialog-chat-group">✕</button>
+            </div>
+            <div class="dialog-content">
+                <div class="form-group">
+                    <label>Zuordnungstyp:</label>
+                    <select id="group-type-select" class="dialog-select">
+                        <option value="projekt">Projekt</option>
+                        <option value="ordner">Chat-Ordner</option>
+                    </select>
+                </div>
+                <div class="form-group" style="margin-top:8px;">
+                    <label>Name des Projekts / Ordners:</label>
+                    <input type="text" id="group-name-input" class="dialog-input" placeholder="z. B. Recherche, Arbeit, Privat">
+                </div>
+            </div>
+            <div class="dialog-footer">
+                <button class="btn-send" id="btn-save-chat-group" style="padding:6px 16px;">Zuordnen</button>
+                <button class="btn-tool" data-close="dialog-chat-group">Abbrechen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Versteckte Datei-Inputs für Uploads -->
+    <input type="file" id="file-input-chat-import" accept=".json" style="display:none;">
+    <input type="file" id="file-input-data-import" style="display:none;">
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

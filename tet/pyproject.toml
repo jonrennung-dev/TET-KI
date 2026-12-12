@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "TET"
+version = "1.0.0"
+description = "TET - Lokaler Desktop-Assistent mit lokalem Wissensmodell"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["ai", "desktop-assistant", "offline", "local", "python"]
+authors = [{ name = "TET" }]
+
+[project.scripts]
+tet = "start_tet:main"
+
+[tool.setuptools]
+py-modules = ["start_tet", "update_service", "release_config", "runtime_paths"]
+
+[tool.setuptools.packages.find]
+include = ["core*", "tools*", "ui*", "sammler*", "gesten*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

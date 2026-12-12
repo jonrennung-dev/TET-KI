@@ -1,0 +1,1255 @@
+{
+  "zeitstempel": "2026-10-10 15:03:25",
+  "plattform": {
+    "system": "Windows",
+    "release": "11",
+    "prozessor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "python_version": "3.13.7"
+  },
+  "metriken": {
+    "testfaelle_gesamt": 60,
+    "treffer_gesamt": 56,
+    "trefferquote_prozent": 93.33,
+    "gesamtdauer_sekunden": 34.73,
+    "kategorien": {
+      "wissen": {
+        "gesamt": 25,
+        "treffer": 23,
+        "trefferquote_prozent": 92.0,
+        "durchschnitt_ms": 13.34
+      },
+      "smalltalk": {
+        "gesamt": 15,
+        "treffer": 14,
+        "trefferquote_prozent": 93.33,
+        "durchschnitt_ms": 0.41
+      },
+      "befehl": {
+        "gesamt": 20,
+        "treffer": 19,
+        "trefferquote_prozent": 95.0,
+        "durchschnitt_ms": 1719.51
+      }
+    },
+    "antwortzeit_ms": {
+      "durchschnitt": 578.83,
+      "median": 1.14,
+      "min": 0.0,
+      "max": 31933.54,
+      "p95": 111.76
+    },
+    "validierungs_verlust": {
+      "modell_datei": "tet_medium.pt",
+      "parameter_anzahl": 33903104,
+      "validierungs_verlust": 1.4792,
+      "perplexity": 4.39,
+      "evaluierte_tokens": 16640
+    }
+  },
+  "einzel_ergebnisse": [
+    {
+      "id": 1,
+      "kategorie": "wissen",
+      "frage": "Was ist künstliche Intelligenz?",
+      "antwort": "Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die menschenähnliche Denkleistungen erfordern. Ergänzend: Das Ziel ist es, Maschinen zu entwickeln, die Daten erkennen, Muster finden...",
+      "kanal": "KI",
+      "dauer_ms": 111.76,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "system",
+        "menschenähnlich",
+        "denkleistung",
+        "aufgaben",
+        "intelligenz"
+      ],
+      "erwartete_stichwoerter": [
+        "system",
+        "menschenähnlich",
+        "denkleistung",
+        "aufgaben",
+        "intelligenz"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 2,
+      "kategorie": "wissen",
+      "frage": "Was ist ein neuronales Netz?",
+      "antwort": "Ein neuronales Netz ist ein Rechenmodell, das aus Schichten von Neuronen besteht. Es lernt Muster aus Trainingsdaten, indem es Verbindungsgewichte anpasst.",
+      "kanal": "KI",
+      "dauer_ms": 8.34,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "schichten",
+        "neuronen"
+      ],
+      "erwartete_stichwoerter": [
+        "schichten",
+        "knoten",
+        "neuronen",
+        "verbunden"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 3,
+      "kategorie": "wissen",
+      "frage": "Wie lernen die Neuronen beim Training?",
+      "antwort": "Beim Training eines neuronalen Netzes werden diese Gewichte schrittweise angepasst, um Fehler zu minimieren. Ergänzend: Die beste Haltung ist neugierig, geduldig, kritisch und offen für Korrekturen, w...",
+      "kanal": "KI",
+      "dauer_ms": 9.75,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gewichte",
+        "fehler",
+        "angepasst"
+      ],
+      "erwartete_stichwoerter": [
+        "gewichte",
+        "fehler",
+        "angepasst",
+        "backpropagation"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 4,
+      "kategorie": "wissen",
+      "frage": "Welche Aktivierungsfunktionen gibt es?",
+      "antwort": "Typische Aktivierungsfunktionen sind ReLU, Sigmoid und der Tangens Hyperbolicus Tanh.",
+      "kanal": "KI",
+      "dauer_ms": 9.61,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "relu",
+        "sigmoid",
+        "tanh",
+        "aktivierungsfunktion"
+      ],
+      "erwartete_stichwoerter": [
+        "relu",
+        "sigmoid",
+        "tanh",
+        "aktivierungsfunktion"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 5,
+      "kategorie": "wissen",
+      "frage": "Was ist ein rekurrentes neuronales Netz?",
+      "antwort": "Ein neuronales Netz ist ein Rechenmodell, das aus Schichten von Neuronen besteht. Es lernt Muster aus Trainingsdaten, indem es Verbindungsgewichte anpasst. Ergänzend: Ein rekurrentes neuronales Netz, ...",
+      "kanal": "KI",
+      "dauer_ms": 9.41,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "rnn",
+        "zustand",
+        "erinnern",
+        "schritte"
+      ],
+      "erwartete_stichwoerter": [
+        "rnn",
+        "zustand",
+        "erinnern",
+        "schritte"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 6,
+      "kategorie": "wissen",
+      "frage": "Wie funktioniert ein Transformer?",
+      "antwort": "Ein Transformer ist eine moderne neuronale Architektur mit Self-Attention, die Texteingaben parallel verarbeitet und Wortbeziehungen über weite Strecken erfasst.",
+      "kanal": "KI",
+      "dauer_ms": 9.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "attention",
+        "beziehungen"
+      ],
+      "erwartete_stichwoerter": [
+        "aufmerksamkeit",
+        "attention",
+        "beziehungen",
+        "wörtern"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 7,
+      "kategorie": "wissen",
+      "frage": "Was ist ein Embedding?",
+      "antwort": "Ein Embedding ist eine mehrdimensionale Vektordarstellung, die semantische Ähnlichkeiten zwischen Tokens abbildet.",
+      "kanal": "KI",
+      "dauer_ms": 7.71,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "vektor",
+        "vektordarstellung",
+        "semantisch",
+        "ähnlichkeit",
+        "tokens"
+      ],
+      "erwartete_stichwoerter": [
+        "vektor",
+        "vektordarstellung",
+        "semantisch",
+        "ähnlichkeit",
+        "tokens"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 8,
+      "kategorie": "wissen",
+      "frage": "Was zeichnet die Programmiersprache Python aus?",
+      "antwort": "Python ist eine universelle, interpretierte Programmiersprache mit einer klaren Syntax, die besonders für Datenanalyse, Automatisierung und KI beliebt ist. Ergänzend: Python ist eine beliebte Programm...",
+      "kanal": "KI",
+      "dauer_ms": 11.54,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "python",
+        "lesbarkeit",
+        "programmiersprache",
+        "einfach"
+      ],
+      "erwartete_stichwoerter": [
+        "python",
+        "lesbarkeit",
+        "programmiersprache",
+        "einfach"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 9,
+      "kategorie": "wissen",
+      "frage": "Was ist eine Funktion in einem Programm?",
+      "antwort": "Eine API ist eine festgelegte Schnittstelle, über die ein Programm Funktionen oder Daten eines anderen Programms nutzen kann. Ergänzend: Eine Funktion bündelt wiederverwendbare Anweisungen und kann mi...",
+      "kanal": "KI",
+      "dauer_ms": 10.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "funktion",
+        "anweisungen",
+        "ergebnis"
+      ],
+      "erwartete_stichwoerter": [
+        "funktion",
+        "anweisungen",
+        "parameter",
+        "ergebnis"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 10,
+      "kategorie": "wissen",
+      "frage": "Was ist ein Algorithmus?",
+      "antwort": "Ein Algorithmus ist eine klar definierte Abfolge von Schritten, um ein Problem systematisch zu lösen.",
+      "kanal": "KI",
+      "dauer_ms": 8.55,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "algorithmus",
+        "schritt",
+        "problem"
+      ],
+      "erwartete_stichwoerter": [
+        "algorithmus",
+        "schritt",
+        "anleitung",
+        "lösung",
+        "problem"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 11,
+      "kategorie": "wissen",
+      "frage": "Was ist der Arbeitsspeicher oder RAM?",
+      "antwort": "Der Arbeitsspeicher oder RAM hält Daten bereit, die der Prozessor gerade aktiv verarbeitet. Ergänzend: Der RAM ist ein extrem schneller, flüchtiger Arbeitsspeicher für laufende Prozesse. Eine SSD spei...",
+      "kanal": "KI",
+      "dauer_ms": 9.58,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "arbeitsspeicher",
+        "ram",
+        "flüchtig",
+        "prozessor",
+        "daten"
+      ],
+      "erwartete_stichwoerter": [
+        "arbeitsspeicher",
+        "ram",
+        "flüchtig",
+        "prozessor",
+        "daten"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 12,
+      "kategorie": "wissen",
+      "frage": "Warum eignen sich GPUs für neuronale Netze?",
+      "antwort": "Weil GPUs für Matrixmultiplikationen optimiert sind, eignen sie sich hervorragend für das Training neuronaler Netze.",
+      "kanal": "KI",
+      "dauer_ms": 10.53,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gpu",
+        "matrix",
+        "multiplikation",
+        "training"
+      ],
+      "erwartete_stichwoerter": [
+        "gpu",
+        "parallel",
+        "matrix",
+        "multiplikation",
+        "training"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 13,
+      "kategorie": "wissen",
+      "frage": "Was macht das Domain Name System (DNS)?",
+      "antwort": "Das Domain Name System, kurz DNS, übersetzt lesbare Namen wie beispiel.de in maschinenlesbare IP-Adressen.",
+      "kanal": "KI",
+      "dauer_ms": 9.54,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "dns",
+        "namen",
+        "ip-adressen",
+        "übersetzt"
+      ],
+      "erwartete_stichwoerter": [
+        "dns",
+        "namen",
+        "ip-adressen",
+        "übersetzt"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 14,
+      "kategorie": "wissen",
+      "frage": "Wie viele Planeten kreisen um die Sonne?",
+      "antwort": "Um die Sonne kreisen acht Planeten: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus und Neptun.",
+      "kanal": "KI",
+      "dauer_ms": 10.22,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "acht",
+        "planeten",
+        "sonne",
+        "merkur"
+      ],
+      "erwartete_stichwoerter": [
+        "acht",
+        "planeten",
+        "sonne",
+        "merkur"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 15,
+      "kategorie": "wissen",
+      "frage": "Welcher Planet ist der größte im Sonnensystem?",
+      "antwort": "Jupiter ist der größte Planet im Sonnensystem und besteht größtenteils aus Gas.",
+      "kanal": "KI",
+      "dauer_ms": 10.66,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "jupiter",
+        "größte",
+        "gas"
+      ],
+      "erwartete_stichwoerter": [
+        "jupiter",
+        "größte",
+        "gas"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 16,
+      "kategorie": "wissen",
+      "frage": "Woraus besteht Wasser chemisch?",
+      "antwort": "Ein Element besteht aus einer Atomsorte. Eine chemische Verbindung enthält chemisch verbundene Atome verschiedener Elemente. Ergänzend: Wasser besteht aus den beiden chemischen Elementen Wasserstoff u...",
+      "kanal": "KI",
+      "dauer_ms": 8.94,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "wasserstoff",
+        "sauerstoff",
+        "h2o"
+      ],
+      "erwartete_stichwoerter": [
+        "wasserstoff",
+        "sauerstoff",
+        "h2o"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 17,
+      "kategorie": "wissen",
+      "frage": "Was ist die DNA?",
+      "antwort": "Die DNA im Zellkern enthält die genetischen Baupläne und Erbinformationen eines Organismus.",
+      "kanal": "KI",
+      "dauer_ms": 6.64,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "dna",
+        "zellkern",
+        "baupläne",
+        "erbinformationen"
+      ],
+      "erwartete_stichwoerter": [
+        "dna",
+        "zellkern",
+        "baupläne",
+        "erbinformationen"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 18,
+      "kategorie": "wissen",
+      "frage": "Wann gelang der erste Motorflug?",
+      "antwort": "Der erste erfolgreiche Motorflug gelang den Brüdern Wright im Dezember neunzehnhundertdrei.",
+      "kanal": "KI",
+      "dauer_ms": 9.02,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "wright",
+        "neunzehnhundertdrei",
+        "motorflug"
+      ],
+      "erwartete_stichwoerter": [
+        "wright",
+        "neunzehnhundertdrei",
+        "1903",
+        "motorflug"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 19,
+      "kategorie": "wissen",
+      "frage": "Wie entsteht Regen?",
+      "antwort": "Schall entsteht durch Schwingungen und benötigt ein Medium wie Luft, Wasser oder einen Festkörper. Ergänzend: Gewinn entsteht, wenn die Erträge eines Zeitraums die Aufwendungen übersteigen.",
+      "kanal": "KI",
+      "dauer_ms": 7.26,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "regen",
+        "wassertröpfchen",
+        "wolken",
+        "schwerer"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 20,
+      "kategorie": "wissen",
+      "frage": "Was ist ein Schwarzes Loch?",
+      "antwort": "Ein Schwarzes Loch besitzt eine so starke Schwerkraft, dass nicht einmal Licht seiner Anziehung entkommen kann.",
+      "kanal": "KI",
+      "dauer_ms": 8.38,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "schwerkraft",
+        "licht",
+        "anziehung",
+        "schwarz"
+      ],
+      "erwartete_stichwoerter": [
+        "schwerkraft",
+        "licht",
+        "anziehung",
+        "schwarz"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 21,
+      "kategorie": "wissen",
+      "frage": "Wie viele Bits ergeben ein Byte?",
+      "antwort": "Acht Bits ergeben zusammen ein Byte, das zweihundertsechsundfünfzig verschiedene Zustände darstellen kann.",
+      "kanal": "KI",
+      "dauer_ms": 9.32,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "acht",
+        "bit",
+        "byte"
+      ],
+      "erwartete_stichwoerter": [
+        "acht",
+        "bit",
+        "byte"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 22,
+      "kategorie": "wissen",
+      "frage": "Was ist ein Bit?",
+      "antwort": "Ein Bit ist die kleinste Informationseinheit und kann den Zustand null oder eins annehmen.",
+      "kanal": "KI",
+      "dauer_ms": 7.52,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kleinste",
+        "informationseinheit",
+        "null",
+        "eins"
+      ],
+      "erwartete_stichwoerter": [
+        "kleinste",
+        "informationseinheit",
+        "null",
+        "eins"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 23,
+      "kategorie": "wissen",
+      "frage": "Wie hoch ist die Lichtgeschwindigkeit im Vakuum?",
+      "antwort": "Die Lichtgeschwindigkeit im Vakuum beträgt ungefähr dreihunderttausend Kilometer pro Sekunde.",
+      "kanal": "KI",
+      "dauer_ms": 11.32,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "dreihunderttausend",
+        "kilometer",
+        "sekunde",
+        "lichtgeschwindigkeit"
+      ],
+      "erwartete_stichwoerter": [
+        "dreihunderttausend",
+        "kilometer",
+        "sekunde",
+        "lichtgeschwindigkeit"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 24,
+      "kategorie": "wissen",
+      "frage": "Wie lange braucht das Sonnenlicht zur Erde?",
+      "antwort": "Astronomische Entfernungen sind so groß, dass Licht von fernen Objekten lange bis zur Erde unterwegs sein kann.",
+      "kanal": "KI",
+      "dauer_ms": 10.83,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "acht",
+        "minuten",
+        "zwanzig",
+        "sekunden"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 25,
+      "kategorie": "wissen",
+      "frage": "Was ist Backpropagation?",
+      "antwort": "Dieser Anpassungsprozess geschieht über einen mathematischen Algorithmus namens Backpropagation.",
+      "kanal": "KI",
+      "dauer_ms": 7.63,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "backpropagation",
+        "algorithmus",
+        "anpassung"
+      ],
+      "erwartete_stichwoerter": [
+        "backpropagation",
+        "algorithmus",
+        "anpassung",
+        "gewichte",
+        "fehler"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 26,
+      "kategorie": "smalltalk",
+      "frage": "Hallo",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 27,
+      "kategorie": "smalltalk",
+      "frage": "Guten Tag",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 28,
+      "kategorie": "smalltalk",
+      "frage": "Moin",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.0,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 29,
+      "kategorie": "smalltalk",
+      "frage": "Wer bist du?",
+      "antwort": "Ich bin Lokal, eine kleine eigene Offline-KI. Ich arbeite vollständig auf deinem PC – ohne Cloud und ohne fertige Datenbank.",
+      "kanal": "KI",
+      "dauer_ms": 0.02,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "lokal",
+        "ki",
+        "offline"
+      ],
+      "erwartete_stichwoerter": [
+        "tet",
+        "lokal",
+        "ki",
+        "offline"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 30,
+      "kategorie": "smalltalk",
+      "frage": "Wie heißt du?",
+      "antwort": "Fehler in einem Programm werden häufig Bugs genannt, und ihre Beseitigung heißt Debugging. Ergänzend: Eine Galaxie ist eine Ansammlung von Milliarden von Sternen; unsere Heimatgalaxie heißt Milchstraß...",
+      "kanal": "KI",
+      "dauer_ms": 6.07,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "tet",
+        "lokal",
+        "ki"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 31,
+      "kategorie": "smalltalk",
+      "frage": "Wie geht es dir?",
+      "antwort": "Mir geht es gut! Ich laufe direkt lokal auf deinem System und bin einsatzbereit.",
+      "kanal": "KI",
+      "dauer_ms": 0.02,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gut",
+        "bereit",
+        "einsatzbereit"
+      ],
+      "erwartete_stichwoerter": [
+        "gut",
+        "bereit",
+        "einsatzbereit"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 32,
+      "kategorie": "smalltalk",
+      "frage": "Wie gehts?",
+      "antwort": "Mir geht es gut! Ich laufe direkt lokal auf deinem System und bin einsatzbereit.",
+      "kanal": "KI",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gut",
+        "bereit"
+      ],
+      "erwartete_stichwoerter": [
+        "gut",
+        "bereit"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 33,
+      "kategorie": "smalltalk",
+      "frage": "Danke",
+      "antwort": "Gern geschehen!",
+      "kanal": "KI",
+      "dauer_ms": 0.0,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "erwartete_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 34,
+      "kategorie": "smalltalk",
+      "frage": "Vielen Dank",
+      "antwort": "Gern geschehen!",
+      "kanal": "KI",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "erwartete_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 35,
+      "kategorie": "smalltalk",
+      "frage": "Tschüss",
+      "antwort": "Bis später!",
+      "kanal": "KI",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "später",
+        "bis"
+      ],
+      "erwartete_stichwoerter": [
+        "später",
+        "bis"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 36,
+      "kategorie": "smalltalk",
+      "frage": "Auf Wiedersehen",
+      "antwort": "Bis später!",
+      "kanal": "KI",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "später",
+        "bis"
+      ],
+      "erwartete_stichwoerter": [
+        "später",
+        "bis"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 37,
+      "kategorie": "smalltalk",
+      "frage": "Okay",
+      "antwort": "Alles klar.",
+      "kanal": "KI",
+      "dauer_ms": 0.0,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "alles klar",
+        "klar"
+      ],
+      "erwartete_stichwoerter": [
+        "alles klar",
+        "klar"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 38,
+      "kategorie": "smalltalk",
+      "frage": "Super",
+      "antwort": "Alles klar.",
+      "kanal": "KI",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "alles klar",
+        "klar"
+      ],
+      "erwartete_stichwoerter": [
+        "alles klar",
+        "klar"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 39,
+      "kategorie": "smalltalk",
+      "frage": "Hey",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.0,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 40,
+      "kategorie": "smalltalk",
+      "frage": "Servus",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.0,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 41,
+      "kategorie": "befehl",
+      "frage": "/hilfe",
+      "antwort": "Verfügbare Befehle:\n• /analyse <text>       - Textanalyse (Sprache, Wörter, Sätze, Lesezeit)\n• /zusammenfassung <t>  - Wichtigste Sätze zusammenfassen\n• /sprache <text>       - Sprache erkennen (Deuts...",
+      "kanal": "KI",
+      "dauer_ms": 0.0,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "befehl",
+        "analyse",
+        "generiere",
+        "hilfe"
+      ],
+      "erwartete_stichwoerter": [
+        "befehl",
+        "analyse",
+        "generiere",
+        "hilfe"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 42,
+      "kategorie": "befehl",
+      "frage": "/analyse Das ist ein kurzer Test für die Textanalyse.",
+      "antwort": "Analyse: Sprache: Deutsch | Zeichen: 44 | Wörter: 8 | Sätze: 1 | Verschiedene Wörter: 8 | Ø Wortlänge: 4.5 | Lesezeit: ~2s",
+      "kanal": "KI",
+      "dauer_ms": 0.15,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "analyse",
+        "zeichen",
+        "wörter",
+        "sätze"
+      ],
+      "erwartete_stichwoerter": [
+        "analyse",
+        "zeichen",
+        "wörter",
+        "sätze"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 43,
+      "kategorie": "befehl",
+      "frage": "/zusammenfassung Der erste Satz beschreibt den Start. Der zweite Satz beschreibt das Ergebnis.",
+      "antwort": "Zusammenfassung: Der erste Satz beschreibt den Start. Der zweite Satz beschreibt das Ergebnis.",
+      "kanal": "KI",
+      "dauer_ms": 0.06,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "zusammenfassung",
+        "satz"
+      ],
+      "erwartete_stichwoerter": [
+        "zusammenfassung",
+        "satz"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 44,
+      "kategorie": "befehl",
+      "frage": "/sprache This is an english test sentence.",
+      "antwort": "Erkannte Sprache: Englisch",
+      "kanal": "KI",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "sprache",
+        "englisch"
+      ],
+      "erwartete_stichwoerter": [
+        "sprache",
+        "englisch"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 45,
+      "kategorie": "befehl",
+      "frage": "/sprache Das ist ein deutscher Testsatz.",
+      "antwort": "Erkannte Sprache: Deutsch",
+      "kanal": "KI",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "sprache",
+        "deutsch"
+      ],
+      "erwartete_stichwoerter": [
+        "sprache",
+        "deutsch"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 46,
+      "kategorie": "befehl",
+      "frage": "/zusammenhang Ein Algorithmus ist logisch. Der Code folgt dem Algorithmus.",
+      "antwort": "Zusammenhänge: Satz 1 und Satz 2: algorithmus",
+      "kanal": "KI",
+      "dauer_ms": 0.02,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "algorithmus"
+      ],
+      "erwartete_stichwoerter": [
+        "zusammenhang",
+        "gemeinsam",
+        "algorithmus",
+        "wort"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 47,
+      "kategorie": "befehl",
+      "frage": "/generiere Die künstliche Intelligenz",
+      "antwort": "RNN-Fortsetzung: Die künstliche Intelligenz eines Sprafe im Satz, das konsisten, angemeinsam und sie zuverlässig zu lassen.\nEin gutes lokales KI arhinhaltraining verändertvollziehbaren Fortschrie, ohn...",
+      "kanal": "KI",
+      "dauer_ms": 2448.0,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "intelligenz",
+        "ki"
+      ],
+      "erwartete_stichwoerter": [
+        "intelligenz",
+        "ki"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 48,
+      "kategorie": "befehl",
+      "frage": "/transformer Künstliche Intelligenz",
+      "antwort": "Künstliche Intelligenz Marder FT icmommuminzig the\nAntwort: N.hssten i, Fei Sinsu in und Proze Jediasa?\nEin Tang rellische ein vererziz belan Jadiainurdente, Date Ver Klok, SArünflausiesfute das",
+      "kanal": "Transformer",
+      "dauer_ms": 31933.54,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "intelligenz"
+      ],
+      "erwartete_stichwoerter": [
+        "intelligenz",
+        "ki",
+        "transformer"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 49,
+      "kategorie": "befehl",
+      "frage": "/code status",
+      "antwort": "Code-Datenbestand: 31 Quellcode-Dateien in C:\\Users\\jan\\tet\\code_daten.",
+      "kanal": "KI",
+      "dauer_ms": 1.07,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "code",
+        "dateien"
+      ],
+      "erwartete_stichwoerter": [
+        "code",
+        "dateien",
+        "ordner"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 50,
+      "kategorie": "befehl",
+      "frage": "/code suche python",
+      "antwort": "Code-Suche: 9 gefundene Dateien für 'python'.",
+      "kanal": "KI",
+      "dauer_ms": 1.38,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "code",
+        "gefunden",
+        "python",
+        "dateien"
+      ],
+      "erwartete_stichwoerter": [
+        "code",
+        "gefunden",
+        "treffer",
+        "python",
+        "dateien"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 51,
+      "kategorie": "befehl",
+      "frage": "/engine hilfe",
+      "antwort": "/engine synth [anzahl] | /engine rl [episoden] | /engine train [epochen] | /engine web <url>",
+      "kanal": "Engine",
+      "dauer_ms": 0.01,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "engine",
+        "synth",
+        "rl",
+        "train",
+        "web"
+      ],
+      "erwartete_stichwoerter": [
+        "engine",
+        "synth",
+        "rl",
+        "train",
+        "web"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 52,
+      "kategorie": "befehl",
+      "frage": "/pc hilfe",
+      "antwort": "PC-Befehle: /pc hilfe | /pc apps | /pc plan <anweisung> | /pc trockenlauf <befehl> | /pc workflow <befehl>; <befehl> | /pc starte <app> | /pc explorer | /pc systeminfo | /pc web <url> | /pc suche <beg...",
+      "kanal": "PC",
+      "dauer_ms": 0.61,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "pc",
+        "apps",
+        "systeminfo",
+        "suche",
+        "plan"
+      ],
+      "erwartete_stichwoerter": [
+        "pc",
+        "apps",
+        "systeminfo",
+        "suche",
+        "plan"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 53,
+      "kategorie": "befehl",
+      "frage": "/pc systeminfo",
+      "antwort": "System: Windows 11 | Python: 3.13.7",
+      "kanal": "PC",
+      "dauer_ms": 1.16,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "system",
+        "windows"
+      ],
+      "erwartete_stichwoerter": [
+        "system",
+        "windows",
+        "cpu",
+        "ram",
+        "prozessor",
+        "speicher"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 54,
+      "kategorie": "befehl",
+      "frage": "/pc apps",
+      "antwort": "Gefundene Apps: access, administrative tools, antigravity, antigravity ide, blender 5.2, browser opera gx, calculator, character map, claude, cline, cmd, command prompt, component services, computer m...",
+      "kanal": "PC",
+      "dauer_ms": 0.73,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "apps",
+        "notepad",
+        "calc",
+        "explorer"
+      ],
+      "erwartete_stichwoerter": [
+        "apps",
+        "notepad",
+        "calc",
+        "programme",
+        "explorer"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 55,
+      "kategorie": "befehl",
+      "frage": "/pc trockenlauf /pc apps",
+      "antwort": "Geplante Aktionen (noch nicht ausgeführt):\n1. /pc apps",
+      "kanal": "PC",
+      "dauer_ms": 1.11,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "apps"
+      ],
+      "erwartete_stichwoerter": [
+        "trockenlauf",
+        "apps"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 56,
+      "kategorie": "befehl",
+      "frage": "/pc plan erstelle textdatei",
+      "antwort": "Keine erlaubte Aktion erkannt.",
+      "kanal": "PC",
+      "dauer_ms": 0.6,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "plan",
+        "schritt"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 57,
+      "kategorie": "befehl",
+      "frage": "/pc sicherheit status",
+      "antwort": "Sicherheit: Not-Aus=aus, Widerruf=aus",
+      "kanal": "PC",
+      "dauer_ms": 0.65,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "sicherheit",
+        "not-aus"
+      ],
+      "erwartete_stichwoerter": [
+        "sicherheit",
+        "not-aus",
+        "status"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 58,
+      "kategorie": "befehl",
+      "frage": "/profil",
+      "antwort": "Profil-Fehler: cannot import name 'lade_profil' from 'gedaechtnis' (C:\\Users\\jan\\tet\\gedaechtnis.py)",
+      "kanal": "KI",
+      "dauer_ms": 0.02,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "profil",
+        "name"
+      ],
+      "erwartete_stichwoerter": [
+        "profil",
+        "gedächtnis",
+        "fakten",
+        "name"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 59,
+      "kategorie": "befehl",
+      "frage": "/speichern eval_chat_test",
+      "antwort": "Unterhaltung gespeichert: eval_chat_test",
+      "kanal": "System",
+      "dauer_ms": 0.68,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gespeichert",
+        "unterhaltung",
+        "eval_chat_test"
+      ],
+      "erwartete_stichwoerter": [
+        "gespeichert",
+        "unterhaltung",
+        "eval_chat_test"
+      ],
+      "fehler": null
+    },
+    {
+      "id": 60,
+      "kategorie": "befehl",
+      "frage": "/unterhaltungen",
+      "antwort": "Gespeichert: 20260920_141802_generiere_hy, 20260928_214950_transformer_hallo, 20260929_062928_hallo, eval_chat_test",
+      "kanal": "System",
+      "dauer_ms": 0.37,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gespeichert"
+      ],
+      "erwartete_stichwoerter": [
+        "gespeichert",
+        "unterhaltung",
+        "unterhaltungen"
+      ],
+      "fehler": null
+    }
+  ]
+}

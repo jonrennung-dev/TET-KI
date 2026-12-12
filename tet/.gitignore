@@ -1,0 +1,41 @@
+# Python & Virtual Environments
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# Modelle & Checkpoints
+modell.json
+*.pt
+engine_modelle/*.pt
+wissen_2gb.txt
+
+# Trainingsergebnisse & Bilder (verhindert Einfrieren bei 50.000+ Bildern)
+gan_text_ergebnisse/
+gan_mischung_v2/
+bilder/*.png
+bilder/
+gan_training.log
+
+# Lokale Chatverlaeufe, Logs & dynamisches Wissen
+unterhaltungen/
+gelernt.txt
+gespraeche.txt
+pc_aktionen.log
+config/settings.json
+einstellungen.json
+gedaechtnis.json
+wissen.txt
+daten/gesammelt_test/
+engine_daten/synthetische_daten_gui.json
+candidates/
+engine_modelle/candidates/
+
+# PyInstaller-Buildartefakte
+build/
+dist/
+
+# M4: Lokale Lernregeln, Feedback- und Fehlerprotokolle (Nutzerdaten)
+config/learned_rules.json
+daten/feedback.jsonl
+daten/fehlerprotokoll.jsonl

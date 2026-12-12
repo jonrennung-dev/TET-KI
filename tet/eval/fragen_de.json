@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "kategorie": "wissen",
+    "frage": "Was ist künstliche Intelligenz?",
+    "erwartete_stichwoerter": ["system", "menschenähnlich", "denkleistung", "aufgaben", "intelligenz"],
+    "min_treffer": 1
+  },
+  {
+    "id": 2,
+    "kategorie": "wissen",
+    "frage": "Was ist ein neuronales Netz?",
+    "erwartete_stichwoerter": ["schichten", "knoten", "neuronen", "verbunden"],
+    "min_treffer": 1
+  },
+  {
+    "id": 3,
+    "kategorie": "wissen",
+    "frage": "Wie lernen die Neuronen beim Training?",
+    "erwartete_stichwoerter": ["gewichte", "fehler", "angepasst", "backpropagation"],
+    "min_treffer": 1
+  },
+  {
+    "id": 4,
+    "kategorie": "wissen",
+    "frage": "Welche Aktivierungsfunktionen gibt es?",
+    "erwartete_stichwoerter": ["relu", "sigmoid", "tanh", "aktivierungsfunktion"],
+    "min_treffer": 1
+  },
+  {
+    "id": 5,
+    "kategorie": "wissen",
+    "frage": "Was ist ein rekurrentes neuronales Netz?",
+    "erwartete_stichwoerter": ["rnn", "zustand", "erinnern", "schritte"],
+    "min_treffer": 1
+  },
+  {
+    "id": 6,
+    "kategorie": "wissen",
+    "frage": "Wie funktioniert ein Transformer?",
+    "erwartete_stichwoerter": ["aufmerksamkeit", "attention", "beziehungen", "wörtern"],
+    "min_treffer": 1
+  },
+  {
+    "id": 7,
+    "kategorie": "wissen",
+    "frage": "Was ist ein Embedding?",
+    "erwartete_stichwoerter": ["vektor", "vektordarstellung", "semantisch", "ähnlichkeit", "tokens"],
+    "min_treffer": 1
+  },
+  {
+    "id": 8,
+    "kategorie": "wissen",
+    "frage": "Was zeichnet die Programmiersprache Python aus?",
+    "erwartete_stichwoerter": ["python", "lesbarkeit", "programmiersprache", "einfach"],
+    "min_treffer": 1
+  },
+  {
+    "id": 9,
+    "kategorie": "wissen",
+    "frage": "Was ist eine Funktion in einem Programm?",
+    "erwartete_stichwoerter": ["funktion", "anweisungen", "parameter", "ergebnis"],
+    "min_treffer": 1
+  },
+  {
+    "id": 10,
+    "kategorie": "wissen",
+    "frage": "Was ist ein Algorithmus?",
+    "erwartete_stichwoerter": ["algorithmus", "schritt", "anleitung", "lösung", "problem"],
+    "min_treffer": 1
+  },
+  {
+    "id": 11,
+    "kategorie": "wissen",
+    "frage": "Was ist der Arbeitsspeicher oder RAM?",
+    "erwartete_stichwoerter": ["arbeitsspeicher", "ram", "flüchtig", "prozessor", "daten"],
+    "min_treffer": 1
+  },
+  {
+    "id": 12,
+    "kategorie": "wissen",
+    "frage": "Warum eignen sich GPUs für neuronale Netze?",
+    "erwartete_stichwoerter": ["gpu", "parallel", "matrix", "multiplikation", "training"],
+    "min_treffer": 1
+  },
+  {
+    "id": 13,
+    "kategorie": "wissen",
+    "frage": "Was macht das Domain Name System (DNS)?",
+    "erwartete_stichwoerter": ["dns", "namen", "ip-adressen", "übersetzt"],
+    "min_treffer": 1
+  },
+  {
+    "id": 14,
+    "kategorie": "wissen",
+    "frage": "Wie viele Planeten kreisen um die Sonne?",
+    "erwartete_stichwoerter": ["acht", "planeten", "sonne", "merkur"],
+    "min_treffer": 1
+  },
+  {
+    "id": 15,
+    "kategorie": "wissen",
+    "frage": "Welcher Planet ist der größte im Sonnensystem?",
+    "erwartete_stichwoerter": ["jupiter", "größte", "gas"],
+    "min_treffer": 1
+  },
+  {
+    "id": 16,
+    "kategorie": "wissen",
+    "frage": "Woraus besteht Wasser chemisch?",
+    "erwartete_stichwoerter": ["wasserstoff", "sauerstoff", "h2o"],
+    "min_treffer": 1
+  },
+  {
+    "id": 17,
+    "kategorie": "wissen",
+    "frage": "Was ist die DNA?",
+    "erwartete_stichwoerter": ["dna", "zellkern", "baupläne", "erbinformationen"],
+    "min_treffer": 1
+  },
+  {
+    "id": 18,
+    "kategorie": "wissen",
+    "frage": "Wann gelang der erste Motorflug?",
+    "erwartete_stichwoerter": ["wright", "neunzehnhundertdrei", "1903", "motorflug"],
+    "min_treffer": 1
+  },
+  {
+    "id": 19,
+    "kategorie": "wissen",
+    "frage": "Wie entsteht Regen?",
+    "erwartete_stichwoerter": ["regen", "wassertröpfchen", "wolken", "schwerer"],
+    "min_treffer": 1
+  },
+  {
+    "id": 20,
+    "kategorie": "wissen",
+    "frage": "Was ist ein Schwarzes Loch?",
+    "erwartete_stichwoerter": ["schwerkraft", "licht", "anziehung", "schwarz"],
+    "min_treffer": 1
+  },
+  {
+    "id": 21,
+    "kategorie": "wissen",
+    "frage": "Wie viele Bits ergeben ein Byte?",
+    "erwartete_stichwoerter": ["acht", "bit", "byte"],
+    "min_treffer": 1
+  },
+  {
+    "id": 22,
+    "kategorie": "wissen",
+    "frage": "Was ist ein Bit?",
+    "erwartete_stichwoerter": ["kleinste", "informationseinheit", "null", "eins"],
+    "min_treffer": 1
+  },
+  {
+    "id": 23,
+    "kategorie": "wissen",
+    "frage": "Wie hoch ist die Lichtgeschwindigkeit im Vakuum?",
+    "erwartete_stichwoerter": ["dreihunderttausend", "kilometer", "sekunde", "lichtgeschwindigkeit"],
+    "min_treffer": 1
+  },
+  {
+    "id": 24,
+    "kategorie": "wissen",
+    "frage": "Wie lange braucht das Sonnenlicht zur Erde?",
+    "erwartete_stichwoerter": ["acht", "minuten", "zwanzig", "sekunden"],
+    "min_treffer": 1
+  },
+  {
+    "id": 25,
+    "kategorie": "wissen",
+    "frage": "Was ist Backpropagation?",
+    "erwartete_stichwoerter": ["backpropagation", "algorithmus", "anpassung", "gewichte", "fehler"],
+    "min_treffer": 1
+  },
+  {
+    "id": 26,
+    "kategorie": "smalltalk",
+    "frage": "Hallo",
+    "erwartete_stichwoerter": ["hallo", "helfen"],
+    "min_treffer": 1
+  },
+  {
+    "id": 27,
+    "kategorie": "smalltalk",
+    "frage": "Guten Tag",
+    "erwartete_stichwoerter": ["hallo", "helfen"],
+    "min_treffer": 1
+  },
+  {
+    "id": 28,
+    "kategorie": "smalltalk",
+    "frage": "Moin",
+    "erwartete_stichwoerter": ["hallo", "helfen"],
+    "min_treffer": 1
+  },
+  {
+    "id": 29,
+    "kategorie": "smalltalk",
+    "frage": "Wer bist du?",
+    "erwartete_stichwoerter": ["tet", "lokal", "ki", "offline"],
+    "min_treffer": 1
+  },
+  {
+    "id": 30,
+    "kategorie": "smalltalk",
+    "frage": "Wie heißt du?",
+    "erwartete_stichwoerter": ["tet", "lokal", "ki"],
+    "min_treffer": 1
+  },
+  {
+    "id": 31,
+    "kategorie": "smalltalk",
+    "frage": "Wie geht es dir?",
+    "erwartete_stichwoerter": ["gut", "bereit", "einsatzbereit"],
+    "min_treffer": 1
+  },
+  {
+    "id": 32,
+    "kategorie": "smalltalk",
+    "frage": "Wie gehts?",
+    "erwartete_stichwoerter": ["gut", "bereit"],
+    "min_treffer": 1
+  },
+  {
+    "id": 33,
+    "kategorie": "smalltalk",
+    "frage": "Danke",
+    "erwartete_stichwoerter": ["gern", "geschehen"],
+    "min_treffer": 1
+  },
+  {
+    "id": 34,
+    "kategorie": "smalltalk",
+    "frage": "Vielen Dank",
+    "erwartete_stichwoerter": ["gern", "geschehen"],
+    "min_treffer": 1
+  },
+  {
+    "id": 35,
+    "kategorie": "smalltalk",
+    "frage": "Tschüss",
+    "erwartete_stichwoerter": ["später", "bis"],
+    "min_treffer": 1
+  },
+  {
+    "id": 36,
+    "kategorie": "smalltalk",
+    "frage": "Auf Wiedersehen",
+    "erwartete_stichwoerter": ["später", "bis"],
+    "min_treffer": 1
+  },
+  {
+    "id": 37,
+    "kategorie": "smalltalk",
+    "frage": "Okay",
+    "erwartete_stichwoerter": ["alles klar", "klar"],
+    "min_treffer": 1
+  },
+  {
+    "id": 38,
+    "kategorie": "smalltalk",
+    "frage": "Super",
+    "erwartete_stichwoerter": ["alles klar", "klar"],
+    "min_treffer": 1
+  },
+  {
+    "id": 39,
+    "kategorie": "smalltalk",
+    "frage": "Hey",
+    "erwartete_stichwoerter": ["hallo", "helfen"],
+    "min_treffer": 1
+  },
+  {
+    "id": 40,
+    "kategorie": "smalltalk",
+    "frage": "Servus",
+    "erwartete_stichwoerter": ["hallo", "helfen"],
+    "min_treffer": 1
+  },
+  {
+    "id": 41,
+    "kategorie": "befehl",
+    "frage": "/hilfe",
+    "erwartete_stichwoerter": ["befehl", "analyse", "generiere", "hilfe"],
+    "min_treffer": 1
+  },
+  {
+    "id": 42,
+    "kategorie": "befehl",
+    "frage": "/analyse Das ist ein kurzer Test für die Textanalyse.",
+    "erwartete_stichwoerter": ["analyse", "zeichen", "wörter", "sätze"],
+    "min_treffer": 2
+  },
+  {
+    "id": 43,
+    "kategorie": "befehl",
+    "frage": "/zusammenfassung Der erste Satz beschreibt den Start. Der zweite Satz beschreibt das Ergebnis.",
+    "erwartete_stichwoerter": ["zusammenfassung", "satz"],
+    "min_treffer": 1
+  },
+  {
+    "id": 44,
+    "kategorie": "befehl",
+    "frage": "/sprache This is an english test sentence.",
+    "erwartete_stichwoerter": ["sprache", "englisch"],
+    "min_treffer": 1
+  },
+  {
+    "id": 45,
+    "kategorie": "befehl",
+    "frage": "/sprache Das ist ein deutscher Testsatz.",
+    "erwartete_stichwoerter": ["sprache", "deutsch"],
+    "min_treffer": 1
+  },
+  {
+    "id": 46,
+    "kategorie": "befehl",
+    "frage": "/zusammenhang Ein Algorithmus ist logisch. Der Code folgt dem Algorithmus.",
+    "erwartete_stichwoerter": ["zusammenhang", "gemeinsam", "algorithmus", "wort"],
+    "min_treffer": 1
+  },
+  {
+    "id": 47,
+    "kategorie": "befehl",
+    "frage": "/generiere Die künstliche Intelligenz",
+    "erwartete_stichwoerter": ["intelligenz", "ki"],
+    "min_treffer": 1
+  },
+  {
+    "id": 48,
+    "kategorie": "befehl",
+    "frage": "/transformer Künstliche Intelligenz",
+    "erwartete_stichwoerter": ["intelligenz", "ki", "transformer"],
+    "min_treffer": 1
+  },
+  {
+    "id": 49,
+    "kategorie": "befehl",
+    "frage": "/code status",
+    "erwartete_stichwoerter": ["code", "dateien", "ordner"],
+    "min_treffer": 1
+  },
+  {
+    "id": 50,
+    "kategorie": "befehl",
+    "frage": "/code suche python",
+    "erwartete_stichwoerter": ["code", "gefunden", "treffer", "python", "dateien"],
+    "min_treffer": 1
+  },
+  {
+    "id": 51,
+    "kategorie": "befehl",
+    "frage": "/engine hilfe",
+    "erwartete_stichwoerter": ["engine", "synth", "rl", "train", "web"],
+    "min_treffer": 2
+  },
+  {
+    "id": 52,
+    "kategorie": "befehl",
+    "frage": "/pc hilfe",
+    "erwartete_stichwoerter": ["pc", "apps", "systeminfo", "suche", "plan"],
+    "min_treffer": 2
+  },
+  {
+    "id": 53,
+    "kategorie": "befehl",
+    "frage": "/pc systeminfo",
+    "erwartete_stichwoerter": ["system", "windows", "cpu", "ram", "prozessor", "speicher"],
+    "min_treffer": 2
+  },
+  {
+    "id": 54,
+    "kategorie": "befehl",
+    "frage": "/pc apps",
+    "erwartete_stichwoerter": ["apps", "notepad", "calc", "programme", "explorer"],
+    "min_treffer": 1
+  },
+  {
+    "id": 55,
+    "kategorie": "befehl",
+    "frage": "/pc trockenlauf /pc apps",
+    "erwartete_stichwoerter": ["trockenlauf", "apps"],
+    "min_treffer": 1
+  },
+  {
+    "id": 56,
+    "kategorie": "befehl",
+    "frage": "/pc plan erstelle textdatei",
+    "erwartete_stichwoerter": ["plan", "schritt"],
+    "min_treffer": 1
+  },
+  {
+    "id": 57,
+    "kategorie": "befehl",
+    "frage": "/pc sicherheit status",
+    "erwartete_stichwoerter": ["sicherheit", "not-aus", "status"],
+    "min_treffer": 1
+  },
+  {
+    "id": 58,
+    "kategorie": "befehl",
+    "frage": "/profil",
+    "erwartete_stichwoerter": ["profil", "gedächtnis", "fakten", "name"],
+    "min_treffer": 1
+  },
+  {
+    "id": 59,
+    "kategorie": "befehl",
+    "frage": "/speichern eval_chat_test",
+    "erwartete_stichwoerter": ["gespeichert", "unterhaltung", "eval_chat_test"],
+    "min_treffer": 1
+  },
+  {
+    "id": 60,
+    "kategorie": "befehl",
+    "frage": "/unterhaltungen",
+    "erwartete_stichwoerter": ["gespeichert", "unterhaltung", "unterhaltungen"],
+    "min_treffer": 1
+  }
+]

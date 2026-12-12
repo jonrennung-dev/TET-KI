@@ -1,0 +1,1 @@
+"""TET Gesten-Engine - Reine Python-Handerkennung ohne Kamera-Abhängigkeit."""

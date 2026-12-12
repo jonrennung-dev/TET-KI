@@ -1,0 +1,161 @@
+/* Fortgeschrittenes CSS mit Custom Properties, Grid, Flexbox und Animationen */
+
+/* ── Design-Tokens ─────────────────────────────────────────────── */
+:root {
+  --farbe-primaer: hsl(220 80% 50%);
+  --farbe-primaer-dunkel: hsl(220 80% 38%);
+  --farbe-hintergrund: hsl(220 15% 97%);
+  --farbe-text: hsl(220 20% 15%);
+  --farbe-rand: hsl(220 20% 85%);
+  --farbe-fehler: hsl(0 70% 50%);
+  --farbe-erfolg: hsl(140 60% 35%);
+  --radius: 0.5rem;
+  --schatten: 0 2px 8px hsl(220 30% 20% / 12%);
+  --uebergang: 200ms ease;
+  --schrift: "Segoe UI", system-ui, sans-serif;
+}
+
+/* ── Basis-Reset ────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+  font-family: var(--schrift);
+  background: var(--farbe-hintergrund);
+  color: var(--farbe-text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+/* ── Typografie ─────────────────────────────────────────────────── */
+h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.2; }
+h2 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
+h3 { font-size: 1.2rem; }
+p + p { margin-top: 0.75em; }
+a { color: var(--farbe-primaer); text-decoration: underline; }
+a:hover { color: var(--farbe-primaer-dunkel); }
+
+/* ── Layout ─────────────────────────────────────────────────────── */
+.container {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.raster {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.flex-reihe {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* ── Navigation ─────────────────────────────────────────────────── */
+nav { background: var(--farbe-primaer); padding: 0.75rem 1rem; }
+nav ul { list-style: none; display: flex; gap: 1.5rem; }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius);
+  transition: background var(--uebergang);
+}
+nav a:hover,
+nav a[aria-current="page"] { background: hsl(220 80% 30%); }
+
+/* ── Karten ──────────────────────────────────────────────────────── */
+.karte {
+  background: white;
+  border: 1px solid var(--farbe-rand);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--schatten);
+  transition: transform var(--uebergang), box-shadow var(--uebergang);
+}
+.karte:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px hsl(220 30% 20% / 18%);
+}
+
+/* ── Formulare ───────────────────────────────────────────────────── */
+label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
+input, select, textarea {
+  width: 100%;
+  padding: 0.55rem 0.85rem;
+  border: 2px solid var(--farbe-rand);
+  border-radius: var(--radius);
+  font: inherit;
+  background: white;
+  transition: border-color var(--uebergang), box-shadow var(--uebergang);
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--farbe-primaer);
+  box-shadow: 0 0 0 3px hsl(220 80% 50% / 20%);
+}
+input:invalid:not(:placeholder-shown) { border-color: var(--farbe-fehler); }
+input:valid:not(:placeholder-shown) { border-color: var(--farbe-erfolg); }
+
+/* ── Schaltflächen ───────────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: var(--radius);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--uebergang), transform var(--uebergang);
+}
+.btn-primaer { background: var(--farbe-primaer); color: white; }
+.btn-primaer:hover { background: var(--farbe-primaer-dunkel); transform: translateY(-1px); }
+.btn-sekundaer { background: transparent; border: 2px solid var(--farbe-primaer); color: var(--farbe-primaer); }
+.btn-sekundaer:hover { background: var(--farbe-primaer); color: white; }
+.btn:active { transform: translateY(0); }
+
+/* ── Animationen ─────────────────────────────────────────────────── */
+@keyframes einblenden {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.einblenden { animation: einblenden 400ms ease both; }
+
+@keyframes drehen { to { transform: rotate(360deg); } }
+.ladeanimation { animation: drehen 1s linear infinite; width: 1.5rem; height: 1.5rem; }
+
+/* ── Hilfsprogramme ──────────────────────────────────────────────── */
+.visuell-versteckt {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.fett { font-weight: 700; }
+.gedaempft { color: hsl(220 15% 50%); }
+.abstand-oben { margin-top: 2rem; }
+
+/* ── Responsive ──────────────────────────────────────────────────── */
+@media (max-width: 600px) {
+  nav ul { flex-direction: column; gap: 0.5rem; }
+  .raster { grid-template-columns: 1fr; }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --farbe-hintergrund: hsl(220 20% 10%);
+    --farbe-text: hsl(220 15% 90%);
+    --farbe-rand: hsl(220 15% 25%);
+  }
+  .karte { background: hsl(220 20% 15%); }
+  input, select, textarea { background: hsl(220 20% 18%); color: var(--farbe-text); }
+}

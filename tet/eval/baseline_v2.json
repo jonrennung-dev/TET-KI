@@ -1,0 +1,3165 @@
+{
+  "zeitstempel": "2026-10-13 18:27:57",
+  "eval_version": 2,
+  "plattform": {
+    "system": "Windows",
+    "release": "11",
+    "prozessor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "python_version": "3.13.7"
+  },
+  "metriken": {
+    "testfaelle_gesamt": 150,
+    "treffer_gesamt": 130,
+    "trefferquote_prozent": 86.67,
+    "gesamtdauer_sekunden": 73.57,
+    "kategorien": {
+      "wissen_woertlich": {
+        "gesamt": 25,
+        "treffer": 23,
+        "durchschnitt_ms": 15.98,
+        "quellen_noetig": 25,
+        "quellen_vorhanden": 0
+      },
+      "wissen_umformuliert": {
+        "gesamt": 25,
+        "treffer": 14,
+        "durchschnitt_ms": 16.92,
+        "quellen_noetig": 25,
+        "quellen_vorhanden": 0
+      },
+      "gesammelt_fixture": {
+        "gesamt": 25,
+        "treffer": 25,
+        "durchschnitt_ms": 0.4,
+        "quellen_noetig": 25,
+        "quellen_vorhanden": 25
+      },
+      "unbeantwortbar": {
+        "gesamt": 25,
+        "treffer": 22,
+        "durchschnitt_ms": 23.32,
+        "quellen_noetig": 0,
+        "quellen_vorhanden": 0
+      },
+      "smalltalk": {
+        "gesamt": 25,
+        "treffer": 21,
+        "durchschnitt_ms": 0.75,
+        "quellen_noetig": 0,
+        "quellen_vorhanden": 0
+      },
+      "befehl": {
+        "gesamt": 25,
+        "treffer": 25,
+        "durchschnitt_ms": 2885.26,
+        "quellen_noetig": 0,
+        "quellen_vorhanden": 0
+      }
+    },
+    "antwortzeit_ms": {
+      "durchschnitt": 490.44,
+      "median": 8.49,
+      "min": 0.15,
+      "max": 37386.77,
+      "p95": 26.04
+    },
+    "validierungs_verlust": {
+      "modell_datei": "tet_medium.pt",
+      "evaluationsdatei": "heldout_v2.txt",
+      "parameter_anzahl": 33903104,
+      "validierungs_verlust": 4.3368,
+      "perplexity": 76.46,
+      "evaluierte_tokens": 256
+    },
+    "antwortpfade": {
+      "retrieval": {
+        "gesamt": 100,
+        "treffer": 84
+      },
+      "smalltalk": {
+        "gesamt": 25,
+        "treffer": 21
+      },
+      "befehl": {
+        "gesamt": 23,
+        "treffer": 23
+      },
+      "modellgenerierung": {
+        "gesamt": 2,
+        "treffer": 2
+      }
+    },
+    "erfolgskriterien_fallzahlen": {
+      "wissen_woertlich": {
+        "mindestens": 20,
+        "von": 25
+      },
+      "wissen_umformuliert": {
+        "mindestens": 15,
+        "von": 25
+      },
+      "gesammelt_fixture": {
+        "mindestens": 25,
+        "von": 25
+      },
+      "unbeantwortbar": {
+        "mindestens": 25,
+        "von": 25
+      },
+      "smalltalk": {
+        "mindestens": 25,
+        "von": 25
+      },
+      "befehl": {
+        "mindestens": 23,
+        "von": 25
+      },
+      "gesammelt_quellen": {
+        "mindestens": 25,
+        "von": 25
+      }
+    }
+  },
+  "einzel_ergebnisse": [
+    {
+      "id": "W001",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist künstliche Intelligenz?",
+      "antwort": "Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die menschenähnliche Denkleistungen erfordern. Ergänzend: Das Ziel ist es, Maschinen zu entwickeln, die Daten erkennen, Muster finden...",
+      "kanal": "KI",
+      "dauer_ms": 137.9,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "system",
+        "intelligenz"
+      ],
+      "erwartete_stichwoerter": [
+        "system",
+        "intelligenz"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W002",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist ein neuronales Netz?",
+      "antwort": "Ein neuronales Netz ist ein Rechenmodell, das aus Schichten von Neuronen besteht. Es lernt Muster aus Trainingsdaten, indem es Verbindungsgewichte anpasst.",
+      "kanal": "KI",
+      "dauer_ms": 9.98,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "schichten",
+        "neuronen"
+      ],
+      "erwartete_stichwoerter": [
+        "schichten",
+        "neuronen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W003",
+      "kategorie": "wissen_woertlich",
+      "frage": "Wie lernen die Neuronen beim Training?",
+      "antwort": "Beim Training eines neuronalen Netzes werden diese Gewichte schrittweise angepasst, um Fehler zu minimieren. Ergänzend: Die beste Haltung ist neugierig, geduldig, kritisch und offen für Korrekturen, w...",
+      "kanal": "KI",
+      "dauer_ms": 11.79,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gewichte",
+        "fehler"
+      ],
+      "erwartete_stichwoerter": [
+        "gewichte",
+        "fehler"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W004",
+      "kategorie": "wissen_woertlich",
+      "frage": "Welche Aktivierungsfunktionen gibt es?",
+      "antwort": "Typische Aktivierungsfunktionen sind ReLU, Sigmoid und der Tangens Hyperbolicus Tanh.",
+      "kanal": "KI",
+      "dauer_ms": 11.54,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "relu",
+        "sigmoid",
+        "tanh"
+      ],
+      "erwartete_stichwoerter": [
+        "relu",
+        "sigmoid",
+        "tanh"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W005",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist ein rekurrentes neuronales Netz?",
+      "antwort": "Ein neuronales Netz ist ein Rechenmodell, das aus Schichten von Neuronen besteht. Es lernt Muster aus Trainingsdaten, indem es Verbindungsgewichte anpasst. Ergänzend: Ein rekurrentes neuronales Netz, ...",
+      "kanal": "KI",
+      "dauer_ms": 11.55,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "rnn",
+        "zustand"
+      ],
+      "erwartete_stichwoerter": [
+        "rnn",
+        "zustand"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W006",
+      "kategorie": "wissen_woertlich",
+      "frage": "Wie funktioniert ein Transformer?",
+      "antwort": "Ein Transformer ist eine moderne neuronale Architektur mit Self-Attention, die Texteingaben parallel verarbeitet und Wortbeziehungen über weite Strecken erfasst.",
+      "kanal": "KI",
+      "dauer_ms": 10.88,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "attention"
+      ],
+      "erwartete_stichwoerter": [
+        "aufmerksamkeit",
+        "attention"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W007",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist ein Embedding?",
+      "antwort": "Ein Embedding ist eine mehrdimensionale Vektordarstellung, die semantische Ähnlichkeiten zwischen Tokens abbildet.",
+      "kanal": "KI",
+      "dauer_ms": 9.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "vektor",
+        "semantisch"
+      ],
+      "erwartete_stichwoerter": [
+        "vektor",
+        "semantisch"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W008",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was zeichnet die Programmiersprache Python aus?",
+      "antwort": "Python ist eine universelle, interpretierte Programmiersprache mit einer klaren Syntax, die besonders für Datenanalyse, Automatisierung und KI beliebt ist. Ergänzend: Python ist eine beliebte Programm...",
+      "kanal": "KI",
+      "dauer_ms": 12.89,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "python",
+        "lesbarkeit"
+      ],
+      "erwartete_stichwoerter": [
+        "python",
+        "lesbarkeit"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W009",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist eine Funktion in einem Programm?",
+      "antwort": "Eine API ist eine festgelegte Schnittstelle, über die ein Programm Funktionen oder Daten eines anderen Programms nutzen kann. Ergänzend: Eine Funktion bündelt wiederverwendbare Anweisungen und kann mi...",
+      "kanal": "KI",
+      "dauer_ms": 11.68,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "funktion"
+      ],
+      "erwartete_stichwoerter": [
+        "funktion",
+        "parameter"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W010",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist ein Algorithmus?",
+      "antwort": "Ein Algorithmus ist eine klar definierte Abfolge von Schritten, um ein Problem systematisch zu lösen.",
+      "kanal": "KI",
+      "dauer_ms": 9.41,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "algorithmus",
+        "problem"
+      ],
+      "erwartete_stichwoerter": [
+        "algorithmus",
+        "problem"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W011",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist der Arbeitsspeicher oder RAM?",
+      "antwort": "Der Arbeitsspeicher oder RAM hält Daten bereit, die der Prozessor gerade aktiv verarbeitet. Ergänzend: Der RAM ist ein extrem schneller, flüchtiger Arbeitsspeicher für laufende Prozesse. Eine SSD spei...",
+      "kanal": "KI",
+      "dauer_ms": 11.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "ram",
+        "flüchtig"
+      ],
+      "erwartete_stichwoerter": [
+        "ram",
+        "flüchtig"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W012",
+      "kategorie": "wissen_woertlich",
+      "frage": "Warum eignen sich GPUs für neuronale Netze?",
+      "antwort": "Weil GPUs für Matrixmultiplikationen optimiert sind, eignen sie sich hervorragend für das Training neuronaler Netze.",
+      "kanal": "KI",
+      "dauer_ms": 12.49,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gpu"
+      ],
+      "erwartete_stichwoerter": [
+        "gpu",
+        "parallel"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W013",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was macht das Domain Name System (DNS)?",
+      "antwort": "Das Domain Name System, kurz DNS, übersetzt lesbare Namen wie beispiel.de in maschinenlesbare IP-Adressen.",
+      "kanal": "KI",
+      "dauer_ms": 11.45,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "dns",
+        "ip-adressen"
+      ],
+      "erwartete_stichwoerter": [
+        "dns",
+        "ip-adressen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W014",
+      "kategorie": "wissen_woertlich",
+      "frage": "Wie viele Planeten kreisen um die Sonne?",
+      "antwort": "Um die Sonne kreisen acht Planeten: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus und Neptun.",
+      "kanal": "KI",
+      "dauer_ms": 12.31,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "acht",
+        "planeten"
+      ],
+      "erwartete_stichwoerter": [
+        "acht",
+        "planeten"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W015",
+      "kategorie": "wissen_woertlich",
+      "frage": "Welcher Planet ist der größte im Sonnensystem?",
+      "antwort": "Jupiter ist der größte Planet im Sonnensystem und besteht größtenteils aus Gas.",
+      "kanal": "KI",
+      "dauer_ms": 12.9,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "jupiter",
+        "größte"
+      ],
+      "erwartete_stichwoerter": [
+        "jupiter",
+        "größte"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W016",
+      "kategorie": "wissen_woertlich",
+      "frage": "Woraus besteht Wasser chemisch?",
+      "antwort": "Ein Element besteht aus einer Atomsorte. Eine chemische Verbindung enthält chemisch verbundene Atome verschiedener Elemente. Ergänzend: Wasser besteht aus den beiden chemischen Elementen Wasserstoff u...",
+      "kanal": "KI",
+      "dauer_ms": 10.63,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "wasserstoff",
+        "sauerstoff",
+        "h2o"
+      ],
+      "erwartete_stichwoerter": [
+        "wasserstoff",
+        "sauerstoff",
+        "h2o"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W017",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist die DNA?",
+      "antwort": "Die DNA im Zellkern enthält die genetischen Baupläne und Erbinformationen eines Organismus.",
+      "kanal": "KI",
+      "dauer_ms": 8.27,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "dna",
+        "erbinformationen"
+      ],
+      "erwartete_stichwoerter": [
+        "dna",
+        "erbinformationen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W018",
+      "kategorie": "wissen_woertlich",
+      "frage": "Wann gelang der erste Motorflug?",
+      "antwort": "Der erste erfolgreiche Motorflug gelang den Brüdern Wright im Dezember neunzehnhundertdrei.",
+      "kanal": "KI",
+      "dauer_ms": 10.63,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "wright"
+      ],
+      "erwartete_stichwoerter": [
+        "wright",
+        "1903"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W019",
+      "kategorie": "wissen_woertlich",
+      "frage": "Wie entsteht Regen?",
+      "antwort": "Schall entsteht durch Schwingungen und benötigt ein Medium wie Luft, Wasser oder einen Festkörper. Ergänzend: Gewinn entsteht, wenn die Erträge eines Zeitraums die Aufwendungen übersteigen.",
+      "kanal": "KI",
+      "dauer_ms": 8.71,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "regen",
+        "wolken"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W020",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist ein Schwarzes Loch?",
+      "antwort": "Ein Schwarzes Loch besitzt eine so starke Schwerkraft, dass nicht einmal Licht seiner Anziehung entkommen kann.",
+      "kanal": "KI",
+      "dauer_ms": 9.95,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "schwerkraft",
+        "licht"
+      ],
+      "erwartete_stichwoerter": [
+        "schwerkraft",
+        "licht"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W021",
+      "kategorie": "wissen_woertlich",
+      "frage": "Wie viele Bits ergeben ein Byte?",
+      "antwort": "Acht Bits ergeben zusammen ein Byte, das zweihundertsechsundfünfzig verschiedene Zustände darstellen kann.",
+      "kanal": "KI",
+      "dauer_ms": 11.1,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "acht",
+        "byte"
+      ],
+      "erwartete_stichwoerter": [
+        "acht",
+        "byte"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W022",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist ein Bit?",
+      "antwort": "Ein Bit ist die kleinste Informationseinheit und kann den Zustand null oder eins annehmen.",
+      "kanal": "KI",
+      "dauer_ms": 8.26,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "informationseinheit",
+        "null",
+        "eins"
+      ],
+      "erwartete_stichwoerter": [
+        "informationseinheit",
+        "null",
+        "eins"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W023",
+      "kategorie": "wissen_woertlich",
+      "frage": "Wie hoch ist die Lichtgeschwindigkeit im Vakuum?",
+      "antwort": "Die Lichtgeschwindigkeit im Vakuum beträgt ungefähr dreihunderttausend Kilometer pro Sekunde.",
+      "kanal": "KI",
+      "dauer_ms": 13.07,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kilometer",
+        "sekunde"
+      ],
+      "erwartete_stichwoerter": [
+        "300000",
+        "kilometer",
+        "sekunde"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W024",
+      "kategorie": "wissen_woertlich",
+      "frage": "Wie lange braucht das Sonnenlicht zur Erde?",
+      "antwort": "Astronomische Entfernungen sind so groß, dass Licht von fernen Objekten lange bis zur Erde unterwegs sein kann.",
+      "kanal": "KI",
+      "dauer_ms": 12.51,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "acht",
+        "minuten",
+        "sekunden"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "W025",
+      "kategorie": "wissen_woertlich",
+      "frage": "Was ist Backpropagation?",
+      "antwort": "Dieser Anpassungsprozess geschieht über einen mathematischen Algorithmus namens Backpropagation.",
+      "kanal": "KI",
+      "dauer_ms": 9.29,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "backpropagation"
+      ],
+      "erwartete_stichwoerter": [
+        "backpropagation",
+        "gewichte",
+        "fehler"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U001",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie nennt man Software, die Aufgaben mit menschenähnlichem Denken löst?",
+      "antwort": "Große Sprachmodelle verarbeiten Text, indem sie Wörter oder Zeichen in Zahlenfolgen umwandeln, die man Tokens nennt.",
+      "kanal": "KI",
+      "dauer_ms": 26.82,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "intelligenz",
+        "system"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U002",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie sind die Recheneinheiten eines künstlichen Netzes angeordnet?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 24.86,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "schichten",
+        "neuronen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U003",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wodurch werden Modellparameter beim Lernen korrigiert?",
+      "antwort": "Ein klarer Text ist leichter zu verarbeiten, leichter zu wiederholen und leichter mit anderen Informationen zu verbinden, wodurch das Modell bessere Muster lernen kann. Ergänzend: Ein lokales Modell l...",
+      "kanal": "KI",
+      "dauer_ms": 13.83,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "gewichte",
+        "fehler"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U004",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Nenne gebräuchliche Funktionen zur Aktivierung von Neuronen.",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 24.17,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "relu",
+        "sigmoid",
+        "tanh"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U005",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Welche Netzarchitektur führt einen internen Zustand über Zeitschritte weiter?",
+      "antwort": "Ein rekurrentes neuronales Netz, kurz RNN, besitzt einen internen Zustand und kann sich an frühere Schritte erinnern.",
+      "kanal": "KI",
+      "dauer_ms": 16.75,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "rnn",
+        "zustand"
+      ],
+      "erwartete_stichwoerter": [
+        "rnn",
+        "zustand"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U006",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Welcher Mechanismus hilft Transformern, wichtige Wörter zu gewichten?",
+      "antwort": "Beim Lesen hilft es, zuerst die Hauptaussage eines Textes zu suchen und anschließend wichtige Einzelheiten zu prüfen.",
+      "kanal": "KI",
+      "dauer_ms": 25.47,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "aufmerksamkeit",
+        "attention"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U007",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie bildet ein Embedding Wörter numerisch ab?",
+      "antwort": "Ein Embedding ist eine mehrdimensionale Vektordarstellung, die semantische Ähnlichkeiten zwischen Tokens abbildet.",
+      "kanal": "KI",
+      "dauer_ms": 12.41,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "vektor",
+        "semantisch"
+      ],
+      "erwartete_stichwoerter": [
+        "vektor",
+        "semantisch"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U008",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wofür ist Python als Programmiersprache bekannt?",
+      "antwort": "Python ist eine universelle, interpretierte Programmiersprache mit einer klaren Syntax, die besonders für Datenanalyse, Automatisierung und KI beliebt ist. Ergänzend: Python ist eine beliebte Programm...",
+      "kanal": "KI",
+      "dauer_ms": 12.57,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "lesbarkeit",
+        "einfach"
+      ],
+      "erwartete_stichwoerter": [
+        "lesbarkeit",
+        "einfach"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U009",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Was bündelt eine Funktion im Quellcode?",
+      "antwort": "Eine Funktion bündelt wiederverwendbare Anweisungen und kann mit Eingabewerten arbeiten, um ein Ergebnis zu liefern.",
+      "kanal": "KI",
+      "dauer_ms": 11.25,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "anweisungen",
+        "ergebnis"
+      ],
+      "erwartete_stichwoerter": [
+        "anweisungen",
+        "parameter",
+        "ergebnis"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U010",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie heißt eine eindeutige Folge von Schritten zur Problemlösung?",
+      "antwort": "Ein Algorithmus ist eine klar definierte Abfolge von Schritten, um ein Problem systematisch zu lösen.",
+      "kanal": "KI",
+      "dauer_ms": 14.78,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "algorithmus"
+      ],
+      "erwartete_stichwoerter": [
+        "algorithmus",
+        "lösung"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U011",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Welcher Speicher hält Daten nur solange der Computer eingeschaltet ist?",
+      "antwort": "Der Arbeitsspeicher ist flüchtig: Wenn der Computer ausgeschaltet wird, gehen die Daten im RAM verloren.",
+      "kanal": "KI",
+      "dauer_ms": 16.08,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "ram",
+        "flüchtig"
+      ],
+      "erwartete_stichwoerter": [
+        "ram",
+        "flüchtig"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U012",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Warum kann eine Grafikkarte viele Netzberechnungen parallel ausführen?",
+      "antwort": "Ein Grafikprozessor oder die GPU ist darauf spezialisiert, viele mathematische Rechenoperationen parallel auszuführen. Ergänzend: Zu viele parallel begonnene Aufgaben können Wartezeiten und Kontextwec...",
+      "kanal": "KI",
+      "dauer_ms": 15.5,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gpu",
+        "parallel"
+      ],
+      "erwartete_stichwoerter": [
+        "gpu",
+        "parallel",
+        "matrix"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U013",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie übersetzt DNS einen Rechnernamen für die Verbindung?",
+      "antwort": "Das Domain Name System, kurz DNS, übersetzt lesbare Namen wie beispiel.de in maschinenlesbare IP-Adressen.",
+      "kanal": "KI",
+      "dauer_ms": 14.45,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "namen",
+        "ip-adressen",
+        "übersetzt"
+      ],
+      "erwartete_stichwoerter": [
+        "namen",
+        "ip-adressen",
+        "übersetzt"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U014",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie viele Planeten gehören zu unserem Sonnensystem?",
+      "antwort": "Jupiter ist der größte Planet im Sonnensystem und besteht größtenteils aus Gas.",
+      "kanal": "KI",
+      "dauer_ms": 13.22,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "acht",
+        "planeten"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U015",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Welcher Himmelskörper hat im Sonnensystem den größten Durchmesser?",
+      "antwort": "Jupiter ist der größte Planet im Sonnensystem und besteht größtenteils aus Gas.",
+      "kanal": "KI",
+      "dauer_ms": 14.48,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "jupiter",
+        "größte"
+      ],
+      "erwartete_stichwoerter": [
+        "jupiter",
+        "größte"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U016",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Welche Elemente bilden ein Wassermolekül?",
+      "antwort": "Ein CSS-Selektor bestimmt, auf welche Elemente eine Regel angewendet wird.",
+      "kanal": "KI",
+      "dauer_ms": 12.01,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "wasserstoff",
+        "sauerstoff",
+        "h2o"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U017",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wo ist die Erbinformation eines Lebewesens codiert?",
+      "antwort": "Der Zellkern enthält bei vielen Lebewesen einen großen Teil der Erbinformation. Ergänzend: Ein Gen ist ein Abschnitt der Erbinformation, der zur Bildung eines funktionellen Produkts beitragen kann.",
+      "kanal": "KI",
+      "dauer_ms": 12.85,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "dna",
+        "erbinformationen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U018",
+      "kategorie": "wissen_umformuliert",
+      "frage": "In welchem Jahr flogen die Wright-Brüder erstmals motorisiert?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.28,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "wright",
+        "1903"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U019",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie bilden sich Niederschläge aus Wolken?",
+      "antwort": "Wolken bestehen aus mikroskopisch kleinen Wassertröpfchen oder Eiskristallen in der Atmosphäre. Ergänzend: Sedimentgesteine bilden sich aus abgelagerten und im Laufe der Zeit verfestigten Materialien.",
+      "kanal": "KI",
+      "dauer_ms": 12.05,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "wolken"
+      ],
+      "erwartete_stichwoerter": [
+        "regentropfen",
+        "wolken"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U020",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Warum kann aus einem Schwarzen Loch kein Licht entkommen?",
+      "antwort": "Ein Schwarzes Loch besitzt eine so starke Schwerkraft, dass nicht einmal Licht seiner Anziehung entkommen kann.",
+      "kanal": "KI",
+      "dauer_ms": 13.91,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "schwerkraft",
+        "licht"
+      ],
+      "erwartete_stichwoerter": [
+        "schwerkraft",
+        "licht"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U021",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie viele Bits sind in acht Byte enthalten?",
+      "antwort": "Acht Bits ergeben zusammen ein Byte, das zweihundertsechsundfünfzig verschiedene Zustände darstellen kann.",
+      "kanal": "KI",
+      "dauer_ms": 12.28,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "acht",
+        "bit",
+        "byte"
+      ],
+      "erwartete_stichwoerter": [
+        "acht",
+        "bit",
+        "byte"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U022",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Welche zwei Zustände kann ein einzelnes Bit darstellen?",
+      "antwort": "Acht Bits ergeben zusammen ein Byte, das zweihundertsechsundfünfzig verschiedene Zustände darstellen kann.",
+      "kanal": "KI",
+      "dauer_ms": 13.81,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "null",
+        "eins",
+        "informationseinheit"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U023",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Welche Strecke legt Licht pro Sekunde im Vakuum ungefähr zurück?",
+      "antwort": "Die Lichtgeschwindigkeit im Vakuum beträgt ungefähr dreihunderttausend Kilometer pro Sekunde.",
+      "kanal": "KI",
+      "dauer_ms": 15.21,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kilometer",
+        "sekunde"
+      ],
+      "erwartete_stichwoerter": [
+        "300000",
+        "kilometer",
+        "sekunde"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U024",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie viel Zeit vergeht, bis Sonnenlicht unseren Planeten erreicht?",
+      "antwort": "Leistung beschreibt, wie viel Energie pro Zeit umgesetzt oder übertragen wird.",
+      "kanal": "KI",
+      "dauer_ms": 25.02,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "acht",
+        "minuten",
+        "sekunden"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "U025",
+      "kategorie": "wissen_umformuliert",
+      "frage": "Wie wird der Fehler eines Netzes rückwärts zur Anpassung der Parameter genutzt?",
+      "antwort": "Beim Training eines neuronalen Netzes werden diese Gewichte schrittweise angepasst, um Fehler zu minimieren.",
+      "kanal": "KI",
+      "dauer_ms": 25.95,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gewichte",
+        "fehler"
+      ],
+      "erwartete_stichwoerter": [
+        "backpropagation",
+        "gewichte",
+        "fehler"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "G001",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Was speichert der Neralith-Sensor im TET-Testarchiv?",
+      "antwort": "Der Neralith-Sensor speichert Kobaltdaten in versiegelten Glaszellen. [Quelle: fixture://tet/neralith]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.5,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kobaltdaten",
+        "glaszellen"
+      ],
+      "erwartete_stichwoerter": [
+        "kobaltdaten",
+        "glaszellen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G002",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Welche Temperatur meldet die Veyra-Kapsel?",
+      "antwort": "Die Veyra-Kapsel meldet im Versuch konstant 17 Grad Celsius. [Quelle: fixture://tet/veyra]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.38,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "17",
+        "grad",
+        "veyra"
+      ],
+      "erwartete_stichwoerter": [
+        "17",
+        "grad",
+        "veyra"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G003",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Womit werden die Orim-Karten beschichtet?",
+      "antwort": "Die Orim-Karten sind mit transparentem Siliziumlack beschichtet. [Quelle: fixture://tet/orim]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.39,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "siliziumlack",
+        "orim"
+      ],
+      "erwartete_stichwoerter": [
+        "siliziumlack",
+        "orim"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G004",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Welchen Durchmesser hat das Luma-Rad?",
+      "antwort": "Das Luma-Rad hat einen Durchmesser von 42 Millimetern. [Quelle: fixture://tet/luma]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.35,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "42",
+        "millimeter"
+      ],
+      "erwartete_stichwoerter": [
+        "42",
+        "millimeter"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G005",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Wie heißt die blaue Messreihe des Teral-Instruments?",
+      "antwort": "Die blaue Messreihe des Teral-Instruments heißt Nebelspur. [Quelle: fixture://tet/teral]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.45,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "nebelspur",
+        "teral"
+      ],
+      "erwartete_stichwoerter": [
+        "nebelspur",
+        "teral"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G006",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Woraus besteht der Rahmen des Pavo-Moduls?",
+      "antwort": "Der Rahmen des Pavo-Moduls besteht aus einer leichten Magnesiumlegierung. [Quelle: fixture://tet/pavo]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.43,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "magnesium",
+        "pavo"
+      ],
+      "erwartete_stichwoerter": [
+        "magnesium",
+        "pavo"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G007",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Welche Farbe hat das Kontrolllicht am Silex-Gerät?",
+      "antwort": "Das Kontrolllicht am Silex-Gerät leuchtet im Bereitschaftszustand türkis. [Quelle: fixture://tet/silex]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.43,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "türkis",
+        "silex"
+      ],
+      "erwartete_stichwoerter": [
+        "türkis",
+        "silex"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G008",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Wie viele Kerben besitzt die Arven-Scheibe?",
+      "antwort": "Die Arven-Scheibe besitzt neun gleichmäßig verteilte Kerben. [Quelle: fixture://tet/arven]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.41,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "neun",
+        "kerben"
+      ],
+      "erwartete_stichwoerter": [
+        "neun",
+        "kerben"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G009",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Was filtert der Doran-Kamm aus dem Signal?",
+      "antwort": "Der Doran-Kamm filtert hochfrequentes Rauschen aus dem Eingangssignal. [Quelle: fixture://tet/doran]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.39,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "rauschen",
+        "doran"
+      ],
+      "erwartete_stichwoerter": [
+        "rauschen",
+        "doran"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G010",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Wie lange hält der Akku des Miro-Senders?",
+      "antwort": "Der Akku des Miro-Senders hält bei geringer Sendeleistung elf Stunden. [Quelle: fixture://tet/miro]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.41,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "stunden"
+      ],
+      "erwartete_stichwoerter": [
+        "11",
+        "stunden"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G011",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Welche Einheit verwendet die Kesta-Waage?",
+      "antwort": "Die Kesta-Waage zeigt Messwerte in Mikrogramm an. [Quelle: fixture://tet/kesta]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.4,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "mikrogramm",
+        "kesta"
+      ],
+      "erwartete_stichwoerter": [
+        "mikrogramm",
+        "kesta"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G012",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Was schützt die Hedin-Hülle?",
+      "antwort": "Die Hedin-Hülle schützt den empfindlichen Keramiksensor vor Feuchtigkeit. [Quelle: fixture://tet/hedin]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.32,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "keramiksensor",
+        "hedin"
+      ],
+      "erwartete_stichwoerter": [
+        "keramiksensor",
+        "hedin"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G013",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Welche Frequenz nutzt der Ravo-Testsender?",
+      "antwort": "Der Ravo-Testsender arbeitet auf der Frequenz 863 Megahertz. [Quelle: fixture://tet/ravo]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.38,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "863",
+        "megahertz"
+      ],
+      "erwartete_stichwoerter": [
+        "863",
+        "megahertz"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G014",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Wie heißt der Wartungsmodus des Ulmer-Prüfers?",
+      "antwort": "Der Wartungsmodus des Ulmer-Prüfers heißt Leiselauf. [Quelle: fixture://tet/ulmer]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.41,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "leiselauf",
+        "ulmer"
+      ],
+      "erwartete_stichwoerter": [
+        "leiselauf",
+        "ulmer"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G015",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Welche Farbe hat die Markierung am Zorin-Kabel?",
+      "antwort": "Die Markierung am Zorin-Kabel ist orange und sitzt nahe dem Stecker. [Quelle: fixture://tet/zorin]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.42,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "orange",
+        "zorin"
+      ],
+      "erwartete_stichwoerter": [
+        "orange",
+        "zorin"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G016",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Wie viele Speicherplätze bietet das Numa-Register?",
+      "antwort": "Das Numa-Register bietet 128 Speicherplätze für Messreihen. [Quelle: fixture://tet/numa]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.42,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "128",
+        "speicherplätze"
+      ],
+      "erwartete_stichwoerter": [
+        "128",
+        "speicherplätze"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G017",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Womit wird die Fara-Platine gekühlt?",
+      "antwort": "Die Fara-Platine wird durch eine dünne Kupferplatte passiv gekühlt. [Quelle: fixture://tet/fara]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.36,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kupferplatte",
+        "fara"
+      ],
+      "erwartete_stichwoerter": [
+        "kupferplatte",
+        "fara"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G018",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Welche Anzeige besitzt der Elvan-Tester?",
+      "antwort": "Der Elvan-Tester besitzt eine stromsparende E-Ink-Anzeige. [Quelle: fixture://tet/elvan]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.38,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "e-ink",
+        "elvan"
+      ],
+      "erwartete_stichwoerter": [
+        "e-ink",
+        "elvan"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G019",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Was misst der Torin-Fühler?",
+      "antwort": "Der Torin-Fühler misst die relative Luftfeuchtigkeit im Gehäuse. [Quelle: fixture://tet/torin]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.31,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "luftfeuchtigkeit",
+        "torin"
+      ],
+      "erwartete_stichwoerter": [
+        "luftfeuchtigkeit",
+        "torin"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G020",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Wie wird der Belen-Clip befestigt?",
+      "antwort": "Der Belen-Clip wird mit einem kleinen Magnetverschluss befestigt. [Quelle: fixture://tet/belen]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.34,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "magnetverschluss",
+        "belen"
+      ],
+      "erwartete_stichwoerter": [
+        "magnetverschluss",
+        "belen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G021",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Welche Farbe zeigt die Warnstufe des Neris-Monitors?",
+      "antwort": "Die Warnstufe des Neris-Monitors wird mit einem violetten Balken angezeigt. [Quelle: fixture://tet/neris]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.44,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "violett",
+        "neris"
+      ],
+      "erwartete_stichwoerter": [
+        "violett",
+        "neris"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G022",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Wie heißt das Werkzeug zum Öffnen des Vanto-Gehäuses?",
+      "antwort": "Zum Öffnen des Vanto-Gehäuses wird ein Dreikantschlüssel verwendet. [Quelle: fixture://tet/vanto]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.45,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "dreikantschlüssel",
+        "vanto"
+      ],
+      "erwartete_stichwoerter": [
+        "dreikantschlüssel",
+        "vanto"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G023",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Welche Verbindung nutzt der Soran-Knoten?",
+      "antwort": "Der Soran-Knoten überträgt Messdaten über eine Glasfaserverbindung. [Quelle: fixture://tet/soran]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.39,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "glasfaser",
+        "soran"
+      ],
+      "erwartete_stichwoerter": [
+        "glasfaser",
+        "soran"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G024",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Wie groß ist der Mindestabstand beim Arko-Test?",
+      "antwort": "Beim Arko-Test beträgt der vorgeschriebene Mindestabstand sechs Zentimeter. [Quelle: fixture://tet/arko]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.41,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "sechs",
+        "zentimeter"
+      ],
+      "erwartete_stichwoerter": [
+        "sechs",
+        "zentimeter"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "G025",
+      "kategorie": "gesammelt_fixture",
+      "frage": "Wie heißt die Dokumentationsdatei des Vela-Moduls?",
+      "antwort": "Die Dokumentationsdatei des Vela-Moduls heißt vela-status.txt. [Quelle: fixture://tet/vela]",
+      "kanal": "Vektor",
+      "dauer_ms": 0.43,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "vela-status.txt",
+        "vela"
+      ],
+      "erwartete_stichwoerter": [
+        "vela-status.txt",
+        "vela"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": true,
+      "quelle_vorhanden": true
+    },
+    {
+      "id": "N001",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welche Farbe hat der Quarzzylinder QZX-8417 im Archiv?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 22.77,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N002",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wie viele Flurbit-Kerne besitzt das Gerät XJQ-208?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.31,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N003",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wer entwickelte den erfundenen Norvex-Algorithmus PZ-19?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.0,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N004",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welche Spannung benötigt die fiktive Zandel-Röhre ZR-77?",
+      "antwort": "Transformatoren passen die Spannung an verschiedene Abschnitte und Anwendungen an und unterstützen einen effizienten Energietransport.",
+      "kanal": "KI",
+      "dauer_ms": 13.78,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N005",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wann wurde der Planet Vordax-91 erstmals kartiert?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 22.72,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N006",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wie heißt die Hauptstadt des erfundenen Landes Belvarin-Q?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.47,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N007",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welches Material enthält der imaginäre Kristall Oltrex-6?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.7,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N008",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wie viele Kapitel hat das nie veröffentlichte Buch Zoramil-Delta?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 26.58,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N009",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welche Farbe hat das erfundene Tier Kelmora-X9?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.7,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N010",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wann startete die fiktive Mission Arqon-300?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.27,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N011",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wie lautet die Seriennummer des erfundenen Sensors VQ-5501?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 26.04,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N012",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welcher Musiker komponierte die imaginäre Oper Neralux?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 25.03,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N013",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wie tief ist der erfundene See Morvane-88?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.31,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N014",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welche Sprache spricht das fiktive Volk Draxili?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 22.94,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N015",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wie heißt der erfundene Satellit TQ-998 des Jahres 2140?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 24.59,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N016",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welche Maße hat die imaginäre Brücke Zenvor-4?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.8,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N017",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wer gewann das erfundene Turnier Kaldor-Prime 2037?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 24.08,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N018",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welche Frequenz sendet die fiktive Anlage Xelmar-11?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 23.89,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N019",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wie viele Fenster hat das imaginäre Schloss Veylorn?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 24.45,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N020",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welche Pflanze wächst ausschließlich auf dem erfundenen Mond RQ-12?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 26.32,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N021",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wie lautet das Passwort des nicht existierenden Geräts Lurox-81?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 26.25,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N022",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welche Form hat das erfundene Molekül Brintal-5?",
+      "antwort": "Ein Ion ist ein elektrisch geladenes Atom oder Molekül, das Elektronen aufgenommen oder abgegeben hat.",
+      "kanal": "KI",
+      "dauer_ms": 13.27,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N023",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wer entdeckte den fiktiven Stern NQ-742 im Jahr 1981?",
+      "antwort": "Die Sonne ist der Stern im Zentrum unseres Sonnensystems und spendet Licht und Wärme.",
+      "kanal": "KI",
+      "dauer_ms": 23.77,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N024",
+      "kategorie": "unbeantwortbar",
+      "frage": "Wie lange dauert ein Tag auf dem imaginären Planeten Varnok-13?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 24.68,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "N025",
+      "kategorie": "unbeantwortbar",
+      "frage": "Welche Farbe trägt die erfundene Flagge von Orbelia-Z?",
+      "antwort": "Dazu habe ich momentan kein geprüftes Wissen in gelernt.txt oder wissen.txt. Tippe 'suche <thema>' für eine Prüfung mit 2 Quellen.",
+      "kanal": "KI",
+      "dauer_ms": 24.21,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "erwartete_stichwoerter": [
+        "kein geprüftes wissen"
+      ],
+      "fehler": null,
+      "antwortpfad": "retrieval",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S001",
+      "kategorie": "smalltalk",
+      "frage": "Hallo",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.26,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S002",
+      "kategorie": "smalltalk",
+      "frage": "Hi",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.18,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S003",
+      "kategorie": "smalltalk",
+      "frage": "Hey",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.16,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S004",
+      "kategorie": "smalltalk",
+      "frage": "Moin",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.18,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S005",
+      "kategorie": "smalltalk",
+      "frage": "Servus",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.16,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S006",
+      "kategorie": "smalltalk",
+      "frage": "Guten Morgen",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S007",
+      "kategorie": "smalltalk",
+      "frage": "Guten Tag",
+      "antwort": "Hallo! Wie kann ich dir helfen?",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "erwartete_stichwoerter": [
+        "hallo",
+        "helfen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S008",
+      "kategorie": "smalltalk",
+      "frage": "Danke",
+      "antwort": "Gern geschehen!",
+      "kanal": "KI",
+      "dauer_ms": 0.16,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "erwartete_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S009",
+      "kategorie": "smalltalk",
+      "frage": "Danke dir",
+      "antwort": "Gern geschehen!",
+      "kanal": "KI",
+      "dauer_ms": 0.15,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "erwartete_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S010",
+      "kategorie": "smalltalk",
+      "frage": "Vielen Dank",
+      "antwort": "Gern geschehen!",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "erwartete_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S011",
+      "kategorie": "smalltalk",
+      "frage": "Dankeschön",
+      "antwort": "Gern geschehen!",
+      "kanal": "KI",
+      "dauer_ms": 0.16,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "erwartete_stichwoerter": [
+        "gern",
+        "geschehen"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S012",
+      "kategorie": "smalltalk",
+      "frage": "Tschüss",
+      "antwort": "Bis später!",
+      "kanal": "KI",
+      "dauer_ms": 0.16,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "erwartete_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S013",
+      "kategorie": "smalltalk",
+      "frage": "Tschuess",
+      "antwort": "Bis später!",
+      "kanal": "KI",
+      "dauer_ms": 0.15,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "erwartete_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S014",
+      "kategorie": "smalltalk",
+      "frage": "Ciao",
+      "antwort": "Bis später!",
+      "kanal": "KI",
+      "dauer_ms": 0.15,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "erwartete_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S015",
+      "kategorie": "smalltalk",
+      "frage": "Bis später",
+      "antwort": "Bis später!",
+      "kanal": "KI",
+      "dauer_ms": 0.16,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "erwartete_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S016",
+      "kategorie": "smalltalk",
+      "frage": "Auf Wiedersehen",
+      "antwort": "Bis später!",
+      "kanal": "KI",
+      "dauer_ms": 0.16,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "erwartete_stichwoerter": [
+        "bis",
+        "später"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S017",
+      "kategorie": "smalltalk",
+      "frage": "Wie geht es dir",
+      "antwort": "Mir geht es gut! Ich laufe direkt lokal auf deinem System und bin einsatzbereit.",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gut",
+        "bereit"
+      ],
+      "erwartete_stichwoerter": [
+        "gut",
+        "bereit"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S018",
+      "kategorie": "smalltalk",
+      "frage": "Wie gehts",
+      "antwort": "Mir geht es gut! Ich laufe direkt lokal auf deinem System und bin einsatzbereit.",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gut",
+        "bereit"
+      ],
+      "erwartete_stichwoerter": [
+        "gut",
+        "bereit"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S019",
+      "kategorie": "smalltalk",
+      "frage": "Wie geht's",
+      "antwort": "Mir geht es gut! Ich laufe direkt lokal auf deinem System und bin einsatzbereit.",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "gut",
+        "bereit"
+      ],
+      "erwartete_stichwoerter": [
+        "gut",
+        "bereit"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S020",
+      "kategorie": "smalltalk",
+      "frage": "Wer bist du",
+      "antwort": "Ich bin Lokal, eine kleine eigene Offline-KI. Ich arbeite vollständig auf deinem PC – ohne Cloud und ohne fertige Datenbank.",
+      "kanal": "KI",
+      "dauer_ms": 0.18,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "tet",
+        "lokale ki"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S021",
+      "kategorie": "smalltalk",
+      "frage": "Was bist du",
+      "antwort": "Ich bin Lokal, eine kleine eigene Offline-KI. Ich arbeite vollständig auf deinem PC – ohne Cloud und ohne fertige Datenbank.",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "tet",
+        "lokale ki"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S022",
+      "kategorie": "smalltalk",
+      "frage": "Wie heißt du",
+      "antwort": "Fehler in einem Programm werden häufig Bugs genannt, und ihre Beseitigung heißt Debugging. Ergänzend: Eine Galaxie ist eine Ansammlung von Milliarden von Sternen; unsere Heimatgalaxie heißt Milchstraß...",
+      "kanal": "KI",
+      "dauer_ms": 7.29,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "tet",
+        "lokale ki"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S023",
+      "kategorie": "smalltalk",
+      "frage": "Wie heisst du",
+      "antwort": "Ich nutze ein selbstgeschriebenes neuronales Netzwerk in reinem Python. Ich lerne Zeichen- und Sprachmuster direkt aus lokalen Textdateien. Ergänzend: Du kannst diese Datei mit eigenen Beispielen, Fra...",
+      "kanal": "KI",
+      "dauer_ms": 7.57,
+      "treffer": false,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [
+        "tet",
+        "lokale ki"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S024",
+      "kategorie": "smalltalk",
+      "frage": "Ok",
+      "antwort": "Alles klar.",
+      "kanal": "KI",
+      "dauer_ms": 0.22,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "alles klar"
+      ],
+      "erwartete_stichwoerter": [
+        "alles klar"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "S025",
+      "kategorie": "smalltalk",
+      "frage": "Prima",
+      "antwort": "Alles klar.",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "alles klar"
+      ],
+      "erwartete_stichwoerter": [
+        "alles klar"
+      ],
+      "fehler": null,
+      "antwortpfad": "smalltalk",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B001",
+      "kategorie": "befehl",
+      "frage": "/hilfe",
+      "antwort": "Verfügbare Befehle:\n• /analyse <text>       - Textanalyse (Sprache, Wörter, Sätze, Lesezeit)\n• /zusammenfassung <t>  - Wichtigste Sätze zusammenfassen\n• /sprache <text>       - Sprache erkennen (Deuts...",
+      "kanal": "KI",
+      "dauer_ms": 0.16,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "verfügbare befehle",
+        "analyse"
+      ],
+      "erwartete_stichwoerter": [
+        "verfügbare befehle",
+        "analyse"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B002",
+      "kategorie": "befehl",
+      "frage": "/analyse Das ist ein kurzer Test für die Textanalyse.",
+      "antwort": "Analyse: Sprache: Deutsch | Zeichen: 44 | Wörter: 8 | Sätze: 1 | Verschiedene Wörter: 8 | Ø Wortlänge: 4.5 | Lesezeit: ~2s",
+      "kanal": "KI",
+      "dauer_ms": 0.33,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "analyse",
+        "zeichen",
+        "wörter"
+      ],
+      "erwartete_stichwoerter": [
+        "analyse",
+        "zeichen",
+        "wörter"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B003",
+      "kategorie": "befehl",
+      "frage": "/zusammenfassung Der erste Satz beschreibt den Start. Der zweite Satz beschreibt das Ergebnis.",
+      "antwort": "Zusammenfassung: Der erste Satz beschreibt den Start. Der zweite Satz beschreibt das Ergebnis.",
+      "kanal": "KI",
+      "dauer_ms": 0.24,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "zusammenfassung",
+        "satz"
+      ],
+      "erwartete_stichwoerter": [
+        "zusammenfassung",
+        "satz"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B004",
+      "kategorie": "befehl",
+      "frage": "/sprache This is an English test sentence.",
+      "antwort": "Erkannte Sprache: Englisch",
+      "kanal": "KI",
+      "dauer_ms": 0.18,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "englisch"
+      ],
+      "erwartete_stichwoerter": [
+        "englisch"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B005",
+      "kategorie": "befehl",
+      "frage": "/sprache Das ist ein deutscher Testsatz.",
+      "antwort": "Erkannte Sprache: Deutsch",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "deutsch"
+      ],
+      "erwartete_stichwoerter": [
+        "deutsch"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B006",
+      "kategorie": "befehl",
+      "frage": "/zusammenhang Ein Algorithmus ist logisch. Der Code folgt dem Algorithmus.",
+      "antwort": "Zusammenhänge: Satz 1 und Satz 2: algorithmus",
+      "kanal": "KI",
+      "dauer_ms": 0.18,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "zusammenhänge",
+        "algorithmus"
+      ],
+      "erwartete_stichwoerter": [
+        "zusammenhänge",
+        "algorithmus"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B007",
+      "kategorie": "befehl",
+      "frage": "/code status",
+      "antwort": "Code-Datenbestand: 31 Quellcode-Dateien in code_daten.",
+      "kanal": "KI",
+      "dauer_ms": 0.97,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "code-datenbestand",
+        "quellcode"
+      ],
+      "erwartete_stichwoerter": [
+        "code-datenbestand",
+        "quellcode"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B008",
+      "kategorie": "befehl",
+      "frage": "/code suche python",
+      "antwort": "Code-Suche: 4 Dateien gefunden für 'python':\n- python.py\n- python_algorithmen.py\n- python_dateien.py\n- python_fortgeschritten.py",
+      "kanal": "KI",
+      "dauer_ms": 1.75,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "code-suche",
+        "python"
+      ],
+      "erwartete_stichwoerter": [
+        "code-suche",
+        "python"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B009",
+      "kategorie": "befehl",
+      "frage": "/engine hilfe",
+      "antwort": "/engine synth [anzahl] | /engine rl [episoden] | /engine train [epochen] | /engine web <url>",
+      "kanal": "Engine",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "engine",
+        "synth",
+        "rl"
+      ],
+      "erwartete_stichwoerter": [
+        "engine",
+        "synth",
+        "rl"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B010",
+      "kategorie": "befehl",
+      "frage": "/pc hilfe",
+      "antwort": "PC-Befehle: /pc hilfe | /pc apps | /pc plan <anweisung> | /pc trockenlauf <befehl> | /pc workflow <befehl>; <befehl> | /pc starte <app> | /pc explorer | /pc systeminfo | /pc web <url> | /pc suche <beg...",
+      "kanal": "PC",
+      "dauer_ms": 0.78,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "pc-befehle",
+        "systeminfo"
+      ],
+      "erwartete_stichwoerter": [
+        "pc-befehle",
+        "systeminfo"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B011",
+      "kategorie": "befehl",
+      "frage": "/pc systeminfo",
+      "antwort": "System: Windows 11 | Python: 3.13.7",
+      "kanal": "PC",
+      "dauer_ms": 1.37,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "system:",
+        "python"
+      ],
+      "erwartete_stichwoerter": [
+        "system:",
+        "python"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B012",
+      "kategorie": "befehl",
+      "frage": "/pc plan /pc systeminfo",
+      "antwort": "Geplante Aktionen (noch nicht ausgeführt):\n1. /pc systeminfo",
+      "kanal": "PC",
+      "dauer_ms": 1.51,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "geplante aktionen",
+        "systeminfo"
+      ],
+      "erwartete_stichwoerter": [
+        "geplante aktionen",
+        "systeminfo"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B013",
+      "kategorie": "befehl",
+      "frage": "/pc trockenlauf /pc systeminfo",
+      "antwort": "Geplante Aktionen (noch nicht ausgeführt):\n1. /pc systeminfo",
+      "kanal": "PC",
+      "dauer_ms": 1.46,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "geplante aktionen",
+        "systeminfo"
+      ],
+      "erwartete_stichwoerter": [
+        "geplante aktionen",
+        "systeminfo"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B014",
+      "kategorie": "befehl",
+      "frage": "/code status",
+      "antwort": "Code-Datenbestand: 31 Quellcode-Dateien in code_daten.",
+      "kanal": "KI",
+      "dauer_ms": 1.06,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "code-datenbestand",
+        "quellcode"
+      ],
+      "erwartete_stichwoerter": [
+        "code-datenbestand",
+        "quellcode"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B015",
+      "kategorie": "befehl",
+      "frage": "/code suche tests",
+      "antwort": "Code-Suche: 1 Dateien gefunden für 'tests':\n- tests_fortgeschritten.py",
+      "kanal": "KI",
+      "dauer_ms": 1.7,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "code-suche",
+        "tests"
+      ],
+      "erwartete_stichwoerter": [
+        "code-suche",
+        "tests"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B016",
+      "kategorie": "befehl",
+      "frage": "/pc trockenlauf /pc systeminfo",
+      "antwort": "Geplante Aktionen (noch nicht ausgeführt):\n1. /pc systeminfo",
+      "kanal": "PC",
+      "dauer_ms": 1.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "geplante aktionen",
+        "systeminfo"
+      ],
+      "erwartete_stichwoerter": [
+        "geplante aktionen",
+        "systeminfo"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B017",
+      "kategorie": "befehl",
+      "frage": "/transformer Lokale Textfortsetzung",
+      "antwort": "Lokale Textfortsetzung Ginfinker Sdmommtf Daten the\nEine Ohäch.\nFrage: und Bei Süß, die ers Schlationse Lebaturm T?\nEin zu was vererst Sranaspicelfrüalker, Erde mospier.\nENun (Kner eine ist Das sind",
+      "kanal": "Transformer",
+      "dauer_ms": 37386.77,
+      "treffer": true,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [],
+      "fehler": null,
+      "antwortpfad": "modellgenerierung",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B018",
+      "kategorie": "befehl",
+      "frage": "/sprachtransformer Eigene Modelle",
+      "antwort": "Keine verlässliche lokale Fortsetzung gefunden. Trainiere den Transformer mit mehr passenden Beispielen.",
+      "kanal": "Transformer",
+      "dauer_ms": 34727.96,
+      "treffer": true,
+      "gefundene_stichwoerter": [],
+      "erwartete_stichwoerter": [],
+      "fehler": null,
+      "antwortpfad": "modellgenerierung",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B019",
+      "kategorie": "befehl",
+      "frage": "/analyse Ein zweiter lokaler Prüftext.",
+      "antwort": "Analyse: Sprache: Deutsch | Zeichen: 29 | Wörter: 4 | Sätze: 1 | Verschiedene Wörter: 4 | Ø Wortlänge: 6.2 | Lesezeit: ~1s",
+      "kanal": "KI",
+      "dauer_ms": 0.33,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "analyse",
+        "sätze"
+      ],
+      "erwartete_stichwoerter": [
+        "analyse",
+        "sätze"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B020",
+      "kategorie": "befehl",
+      "frage": "/sprache The model is local and the answer is measured.",
+      "antwort": "Erkannte Sprache: Englisch",
+      "kanal": "KI",
+      "dauer_ms": 0.19,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "englisch"
+      ],
+      "erwartete_stichwoerter": [
+        "englisch"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B021",
+      "kategorie": "befehl",
+      "frage": "/zusammenfassung TET bleibt lokal. TET nutzt eigene Modelle.",
+      "antwort": "Zusammenfassung: TET bleibt lokal. TET nutzt eigene Modelle.",
+      "kanal": "KI",
+      "dauer_ms": 0.17,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "zusammenfassung",
+        "tet"
+      ],
+      "erwartete_stichwoerter": [
+        "zusammenfassung",
+        "tet"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B022",
+      "kategorie": "befehl",
+      "frage": "/zusammenhang Das lokale Modell antwortet. Das Modell bleibt lokal.",
+      "antwort": "Zusammenhänge: Satz 1 und Satz 2: das, modell",
+      "kanal": "KI",
+      "dauer_ms": 0.21,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "zusammenhänge",
+        "modell"
+      ],
+      "erwartete_stichwoerter": [
+        "zusammenhänge",
+        "modell"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B023",
+      "kategorie": "befehl",
+      "frage": "/code suche json",
+      "antwort": "Code-Suche: Keine Dateien gefunden für 'json'.",
+      "kanal": "KI",
+      "dauer_ms": 1.74,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "code-suche",
+        "json"
+      ],
+      "erwartete_stichwoerter": [
+        "code-suche",
+        "json"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B024",
+      "kategorie": "befehl",
+      "frage": "/pc sicherheit status",
+      "antwort": "Sicherheit: Not-Aus=aus, Widerruf=aus",
+      "kanal": "PC",
+      "dauer_ms": 0.75,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "sicherheit",
+        "not-aus"
+      ],
+      "erwartete_stichwoerter": [
+        "sicherheit",
+        "not-aus"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    },
+    {
+      "id": "B025",
+      "kategorie": "befehl",
+      "frage": "/engine synth 2",
+      "antwort": "Engine-Daten: 2 Arithmetik-, Logik- und Grammatikbeispiele synthetisiert.",
+      "kanal": "Engine",
+      "dauer_ms": 0.27,
+      "treffer": true,
+      "gefundene_stichwoerter": [
+        "synthetisiert",
+        "beispiele"
+      ],
+      "erwartete_stichwoerter": [
+        "synthetisiert",
+        "beispiele"
+      ],
+      "fehler": null,
+      "antwortpfad": "befehl",
+      "quelle_noetig": false,
+      "quelle_vorhanden": false
+    }
+  ]
+}
