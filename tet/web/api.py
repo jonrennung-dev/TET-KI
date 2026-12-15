@@ -1746,14 +1746,14 @@ def save_deck_state() -> Any:
 def system_info() -> Any:
     try:
         import platform
-        from runtime_paths import user_data_directory
+        from runtime_paths import display_user_data_directory
         from start_tet import __version__
 
         return jsonify({
             "ok": True,
             "version": __version__,
             "app_name": "TET AI WORKSPACE",
-            "user_data_path": str(user_data_directory()),
+            "user_data_path": display_user_data_directory(),
             "platform": platform.platform(),
             "python_version": platform.python_version(),
         })

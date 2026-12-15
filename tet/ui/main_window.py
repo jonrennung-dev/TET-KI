@@ -223,9 +223,9 @@ class MainWindow(QMainWindow):
 
     def _show_about(self) -> None:
         from start_tet import __version__
-        from runtime_paths import user_data_directory
+        from runtime_paths import display_user_data_directory
 
-        data_directory = html.escape(str(user_data_directory()))
+        data_directory = html.escape(display_user_data_directory())
         QMessageBox.about(
             self,
             "Über TET",

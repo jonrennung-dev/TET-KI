@@ -113,6 +113,23 @@ def user_data_directory() -> Path:
     return destination
 
 
+def display_user_data_directory(path: Path | None = None) -> str:
+    """Liefert einen Benutzerpfad mit maskiertem Home-Verzeichnis fuer die Anzeige."""
+    data_directory = path if path is not None else user_data_directory()
+    data_text = str(data_directory)
+    home_text = str(Path.home())
+
+    if data_text.casefold() == home_text.casefold():
+        return "<Benutzer>"
+
+    if data_text.casefold().startswith(home_text.casefold()):
+        suffix = data_text[len(home_text):]
+        if suffix.startswith(("/", "\\")):
+            return f"<Benutzer>{suffix}"
+
+    return data_text
+
+
 def user_data_path(*parts: str) -> Path:
     if not _is_frozen():
         return Path(*parts) if parts else Path(".")

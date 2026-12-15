@@ -46,3 +46,14 @@ def test_source_mode_keeps_current_working_directory(tmp_path, monkeypatch):
 
     assert runtime_paths.user_data_path("unterhaltungen") == Path("unterhaltungen")
     assert runtime_paths.user_data_path("unterhaltungen").resolve() == Path.cwd() / "unterhaltungen"
+
+
+def test_display_user_data_directory_masks_home_name(tmp_path, monkeypatch):
+    home = tmp_path / "Users" / "MeinName"
+    data_directory = home / "AppData" / "Local" / "TET"
+    monkeypatch.setattr(runtime_paths.Path, "home", classmethod(lambda cls: home))
+
+    displayed = runtime_paths.display_user_data_directory(data_directory)
+
+    assert displayed == "<Benutzer>/AppData/Local/TET"
+    assert "MeinName" not in displayed

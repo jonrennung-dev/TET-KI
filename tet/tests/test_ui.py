@@ -303,6 +303,7 @@ def test_about_dialog_identifies_product_version(monkeypatch):
     _application()
     shown = []
     monkeypatch.setattr(QMessageBox, "about", lambda parent, title, text: shown.append((title, text)))
+    monkeypatch.setattr("runtime_paths.display_user_data_directory", lambda: "<Benutzer>/AppData/Local/TET")
     window = MainWindow()
 
     window._show_about()
@@ -310,7 +311,7 @@ def test_about_dialog_identifies_product_version(monkeypatch):
     assert shown[0][0] == "Über TET"
     assert "TET 1.0.0" in shown[0][1]
     assert "Internetverbindung" in shown[0][1]
-    assert str(runtime_paths.user_data_directory()) in shown[0][1]
+    assert "&lt;Benutzer&gt;/AppData/Local/TET" in shown[0][1]
     window.close()
 
 
